@@ -10,10 +10,12 @@ workers_dev = false
 [[routes]]
 pattern = "cheat-wardogs.net"
 custom_domain = true
+zone_name = "cheat-wardogs.net"
 
 [[routes]]
 pattern = "www.cheat-wardogs.net"
 custom_domain = true
+zone_name = "cheat-wardogs.net"
 
 # Build-time (Cloudflare dashboard or GitHub Actions): set secret INDEXNOW_KEY so
 # `npm run build` publishes /{key}.txt and runs IndexNow. See docs/DEPLOY.md.
