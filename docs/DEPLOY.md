@@ -1,6 +1,6 @@
-# Deploy cheat-wardogs.net (Cloudflare Worker)
+# Deploy Wardogs (Cloudflare Worker)
 
-Production serves the Astro static build from `dist/` via `src/worker.ts`.
+For now, the Astro static build in `dist/` is served by `src/worker.ts` on the account's `workers.dev` URL. `cheat-wardogs.net` will be connected later.
 
 ## Build & deploy
 
@@ -12,18 +12,19 @@ npx wrangler deploy
 
 ## Worker settings
 
-In **Cloudflare → Workers & Pages → cheatwardogs → Settings**:
+In **Cloudflare → Workers & Pages → che-t-wardogs-net → Settings**:
 
 | Variable | Type | Value |
 |----------|------|--------|
 | `INDEXNOW_KEY` | Secret | Random hex (optional; enables IndexNow on build) |
 | `INDEXNOW_HOST` | Plain | `cheat-wardogs.net` (default in `wrangler.toml`) |
 
-Build publishes `https://cheat-wardogs.net/{INDEXNOW_KEY}.txt` when the secret is set.
+Keep the GitHub repository variable `PRODUCTION_DOMAIN_READY` unset until the custom domain is live. This keeps IndexNow submission and live-domain audits off during preview deployment. Once the domain is live, set it to `true` and provide `INDEXNOW_KEY` if wanted.
 
-## Canonical host
+## Temporary preview URL
 
-- Canonical: `https://cheat-wardogs.net`
-- The Worker redirects `www` and HTTP requests to the canonical HTTPS host. Historical page URLs remain mapped to Wardogs pages in `public/_redirects` to preserve existing links.
-- Both Worker custom domains specify `zone_name = "cheat-wardogs.net"` in `wrangler.toml`. The `cheat-wardogs.net` zone must be active in the same Cloudflare account as `CLOUDFLARE_ACCOUNT_ID`, and the deploy token must be able to manage Workers and the zone. Cloudflare error `10082` means the route's zone could not be inferred or found. If it persists after this config change, add or move the domain's zone to that account and finish its nameserver setup before rerunning deploy.
-- Cloudflare error `10083` means the named zone does not exist in the account used by the build. Add `cheat-wardogs.net` to that account, or configure the build to use the account that already owns the zone. Wait for the zone to become active, then rerun the deployment. The Worker name in this file matches the Workers Builds project (`che-t-wardogs-net`).
+- `wrangler.toml` enables `workers_dev = true` and has no custom-domain routes. This avoids Cloudflare zone errors while the domain is disconnected.
+- The preview URL has the form `https://che-t-wardogs-net.<account-subdomain>.workers.dev`. Find the exact address in the successful Wrangler deploy output or the Worker dashboard.
+- Optionally set the GitHub repository variable `WORKERS_PREVIEW_URL` to that exact URL to enable automated preview smoke tests.
+- HTML canonical URLs, sitemap entries and the status-page canonical remain `https://cheat-wardogs.net`, ready for the future domain. Preview requests stay on the preview host.
+- When the `cheat-wardogs.net` zone is active in the deployment account, restore the two custom-domain routes and set `PRODUCTION_DOMAIN_READY=true`. Historical page redirects in `public/_redirects` remain available.

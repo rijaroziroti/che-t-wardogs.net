@@ -3,6 +3,9 @@
  * Usage: node scripts/verify-live.mjs [baseUrl]
  */
 const base = (process.argv[2] ?? 'https://cheat-wardogs.net').replace(/\/$/, '');
+const expectedCanonicalOrigin = new URL(base).hostname.endsWith('.workers.dev')
+  ? 'https://cheat-wardogs.net'
+  : new URL(base).origin;
 const paths = ['/', '/status/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/wardogs-cheats/'];
 const fetchOpts = {
   redirect: 'follow',
@@ -20,11 +23,11 @@ for (const p of paths) {
   try {
     if (p === '/status/') {
       const status = await fetch(url, { ...fetchOpts, redirect: 'manual' });
-      const canonical = new URL(url).origin;
+      const requestOrigin = new URL(url).origin;
       const location = status.headers.get('location');
-      const sameHost = !location || new URL(location, url).origin === canonical;
+      const sameHost = !location || new URL(location, url).origin === requestOrigin;
       const html = status.status === 200 ? await status.text() : '';
-      const correctCanonical = html.includes(`rel="canonical" href="${canonical}/status/"`);
+      const correctCanonical = html.includes(`rel="canonical" href="${expectedCanonicalOrigin}/status/"`);
       if (status.status !== 200 || location || !sameHost || !correctCanonical) {
         console.error(`FAIL status routing ${status.status} ${url} location=${location ?? 'none'} canonical=${correctCanonical}`);
         failed++;

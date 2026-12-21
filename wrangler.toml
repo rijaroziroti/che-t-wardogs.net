@@ -1,21 +1,12 @@
 # Static Astro site → Cloudflare Worker + assets.
-# Dashboard (cheat-wardogs.net): Speed → Optimization — enable Brotli, Auto Minify (JS/CSS/HTML), and Polish.
-# Worker 301s legacy/www/http to https://cheat-wardogs.net; assets serve dist/.
-# run_worker_first is required so host redirects run before index.html is served.
+# Temporary deployment on the account's workers.dev subdomain.
+# Keep the future cheat-wardogs.net canonical URLs in the generated site.
+# Add custom-domain routes only after the domain's Cloudflare zone is active.
+# run_worker_first keeps checkout redirects and security headers active.
 name = "che-t-wardogs-net"
 main = "src/worker.ts"
 compatibility_date = "2026-10-26"
-workers_dev = false
-
-[[routes]]
-pattern = "cheat-wardogs.net"
-custom_domain = true
-zone_name = "cheat-wardogs.net"
-
-[[routes]]
-pattern = "www.cheat-wardogs.net"
-custom_domain = true
-zone_name = "cheat-wardogs.net"
+workers_dev = true
 
 # Build-time (Cloudflare dashboard or GitHub Actions): set secret INDEXNOW_KEY so
 # `npm run build` publishes /{key}.txt and runs IndexNow. See docs/DEPLOY.md.
