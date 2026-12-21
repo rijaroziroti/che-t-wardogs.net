@@ -52,15 +52,15 @@ if (!fs.existsSync(dist)) {
 
 // 1b) Brand logos must survive post-build pruning (navbar + favicon/footer)
 const brandAssets = [
-  path.join(dist, 'images', 'nav-bodycam-brand.webp'),
-  path.join(dist, 'images', 'bodycam-mark-transparent.png'),
+  path.join(dist, 'images', 'nav-wardogs-brand.webp'),
+  path.join(dist, 'images', 'wardogs-mark-transparent.png'),
   path.join(dist, 'favicon.ico'),
 ];
 for (const file of brandAssets) {
   if (!fs.existsSync(file)) fail('Brand logos in dist', `missing ${path.relative(root, file)}`);
 }
 if (!failures.some((f) => f.startsWith('Brand logos in dist'))) {
-  ok('Brand logos in dist (nav-bodycam-brand.webp + bodycam-mark png + favicon.ico)');
+  ok('Brand logos in dist (nav-wardogs-brand.webp + wardogs-mark png + favicon.ico)');
 }
 
 // 2) robots.txt + sitemap
@@ -75,33 +75,33 @@ if (!fs.existsSync(robotsPath)) {
 } else {
   const robots = read(robotsPath);
   if (!/sitemap:/i.test(robots)) fail('sitemap.xml and robots.txt', 'robots.txt has no Sitemap: line');
-  else if (!/Sitemap:\s*https:\/\/cheats-bodycam\.net\/sitemap-index\.xml/i.test(robots)) {
-    fail('sitemap.xml and robots.txt', 'robots Sitemap must point to https://buybodycamcheats.org/sitemap-index.xml');
-  } else ok('robots.txt live with Sitemap pointing at buybodycamcheats.org');
+  else if (!/Sitemap:\s*https:\/\/cheat-wardogs\.net\/sitemap-index\.xml/i.test(robots)) {
+    fail('sitemap.xml and robots.txt', 'robots Sitemap must point to https://cheat-wardogs.net/sitemap-index.xml');
+  } else ok('robots.txt live with Sitemap pointing at cheat-wardogs.net');
 }
 const sitemapIndexPath = path.join(dist, 'sitemap-index.xml');
 const sitemapPagesPath = path.join(dist, 'sitemap-pages.xml');
 const sitemapBlogPath = path.join(dist, 'sitemap-blog.xml');
 const sitemap0Path = path.join(dist, 'sitemap-0.xml');
 const requiredSitemapUrls = [
-  'https://buybodycamcheats.org/',
-  'https://buybodycamcheats.org/products/bodycam-cheats/',
-  'https://buybodycamcheats.org/products/bodycam-cheats/lite/',
-  'https://buybodycamcheats.org/products/bodycam-cheats/pro/',
-  'https://buybodycamcheats.org/blog/',
-  'https://buybodycamcheats.org/status/',
-  'https://buybodycamcheats.org/faq/',
-  'https://buybodycamcheats.org/support/',
-  'https://buybodycamcheats.org/reviews/',
+  'https://cheat-wardogs.net/',
+  'https://cheat-wardogs.net/products/wardogs-cheats/',
+  'https://cheat-wardogs.net/products/wardogs-cheats/lite/',
+  'https://cheat-wardogs.net/products/wardogs-cheats/pro/',
+  'https://cheat-wardogs.net/blog/',
+  'https://cheat-wardogs.net/status/',
+  'https://cheat-wardogs.net/faq/',
+  'https://cheat-wardogs.net/support/',
+  'https://cheat-wardogs.net/reviews/',
 ];
 if (!fs.existsSync(sitemapIndexPath)) {
   fail('sitemap.xml and robots.txt', 'sitemap-index.xml missing in dist');
 } else {
   const indexSm = read(sitemapIndexPath);
   const missingChildren = [];
-  if (!indexSm.includes('https://buybodycamcheats.org/sitemap-pages.xml')) missingChildren.push('sitemap-pages.xml loc');
-  if (!indexSm.includes('https://buybodycamcheats.org/sitemap-blog.xml')) missingChildren.push('sitemap-blog.xml loc');
-  if (!indexSm.includes('https://buybodycamcheats.org/sitemap-forum.xml')) missingChildren.push('sitemap-forum.xml loc');
+  if (!indexSm.includes('https://cheat-wardogs.net/sitemap-pages.xml')) missingChildren.push('sitemap-pages.xml loc');
+  if (!indexSm.includes('https://cheat-wardogs.net/sitemap-blog.xml')) missingChildren.push('sitemap-blog.xml loc');
+  if (!indexSm.includes('https://cheat-wardogs.net/sitemap-forum.xml')) missingChildren.push('sitemap-forum.xml loc');
   if (!fs.existsSync(sitemapPagesPath)) missingChildren.push('sitemap-pages.xml file');
   if (!fs.existsSync(sitemapBlogPath)) missingChildren.push('sitemap-blog.xml file');
   if (!fs.existsSync(path.join(dist, 'sitemap-forum.xml'))) missingChildren.push('sitemap-forum.xml file');
@@ -112,7 +112,7 @@ if (!fs.existsSync(sitemapIndexPath)) {
     const urlSource = fs.existsSync(sitemap0Path) ? read(sitemap0Path) : `${read(sitemapPagesPath)}\n${read(sitemapBlogPath)}`;
     const miss = requiredSitemapUrls.filter((u) => !urlSource.includes(u));
     const hasForum = /\/forum\//.test(urlSource);
-    const hasEliteProduct = /\/products\/bodycam-cheats\/elite\//.test(urlSource);
+    const hasEliteProduct = /\/products\/wardogs-cheats\/elite\//.test(urlSource);
     if (miss.length) fail('sitemap.xml and robots.txt', `sitemap missing: ${miss.join(', ')}`);
     else if (!hasForum) fail('sitemap.xml and robots.txt', 'sitemap missing /forum/ URLs');
     else if (hasEliteProduct) fail('sitemap.xml and robots.txt', 'sitemap lists removed Elite product URL');
@@ -124,12 +124,12 @@ if (!fs.existsSync(sitemapIndexPath)) {
 const checkoutFile = path.join(src, 'config/checkout-redirects.mjs');
 const redirectsFile = path.join(root, 'public/_redirects');
 const expectedCheckout =
-  'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fbodycam-novaxware&sf=zadeyo';
+  'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fwardogs&sf=zadeyo';
 if (fs.existsSync(checkoutFile)) {
   const c = read(checkoutFile);
-  if (!c.includes(expectedCheckout)) fail('Store/affiliate links', 'bodycam novaxware checkout URL wrong');
-  else if (!c.includes("'/go/bodycam/'")) fail('Store/affiliate links', 'missing /go/bodycam/ checkout');
-  else ok('Checkout redirect config targets bodycam-novaxware');
+  if (!c.includes(expectedCheckout)) fail('Store/affiliate links', 'Wardogs checkout URL wrong');
+  else if (!c.includes("'/go/wardogs/'")) fail('Store/affiliate links', 'missing /go/wardogs/ checkout');
+  else ok('Checkout redirect config targets Wardogs');
 } else {
   fail('Store/affiliate links', 'checkout-redirects.mjs missing');
 }
@@ -140,14 +140,14 @@ if (fs.existsSync(redirectsFile)) {
     fail('Store/affiliate links', '_redirects must not use absolute source URLs (CF Workers)');
   } else if (ruleLines.length > 100) {
     fail('Store/affiliate links', `_redirects has ${ruleLines.length} rules (CF max 100)`);
-  } else if (!r.includes('%2Fproducts%2Fbodycam-novaxware')) {
-    fail('Store/affiliate links', '_redirects missing bodycam-novaxware checkout');
+  } else if (!r.includes('%2Fproducts%2Fwardogs&sf=zadeyo')) {
+    fail('Store/affiliate links', '_redirects missing Wardogs checkout');
   }
-  else if (!r.includes('/cheats/lite/ /products/bodycam-cheats/lite/ 301')) {
+  else if (!r.includes('/cheats/lite/ /products/wardogs-cheats/lite/ 301')) {
     fail('Store/affiliate links', '_redirects lite must 301 to Lite product page');
-  } else if (!r.includes('/cheats/pro/ /products/bodycam-cheats/pro/ 301')) {
+  } else if (!r.includes('/cheats/pro/ /products/wardogs-cheats/pro/ 301')) {
     fail('Store/affiliate links', '_redirects pro must 301 to Pro product page');
-  } else if (!r.includes('/go/bodycam/ ') || !r.includes(' 302')) {
+  } else if (!r.includes('/go/wardogs/ ') || !r.includes(' 302')) {
     fail('Store/affiliate links', '_redirects /go/ must be 302-only (no HTML bridge)');
   } else ok(`public/_redirects OK (${ruleLines.length} rules, relative sources)`);
 }
@@ -155,10 +155,10 @@ const goBridge = path.join(dist, 'go');
 if (!fs.existsSync(goBridge)) {
   fail('Store/affiliate links', 'dist/go redirect stubs missing — Get access 404s in astro preview');
 } else {
-  const stub = path.join(goBridge, 'bodycam', 'index.html');
+  const stub = path.join(goBridge, 'wardogs', 'index.html');
   const html = fs.existsSync(stub) ? read(stub) : '';
-  if (!html.includes('zadeyo.com/go/RIJA') || !html.includes('%2Fproducts%2Fbodycam-novaxware')) {
-    fail('Store/affiliate links', 'dist/go/bodycam/ must redirect to RIJA bodycam-novaxware');
+  if (!html.includes('zadeyo.com/go/RIJA') || !html.includes('%2Fproducts%2Fwardogs')) {
+    fail('Store/affiliate links', 'dist/go/wardogs/ must redirect to RIJA Wardogs');
   } else ok('/go redirect stubs present (preview + Worker/_redirects 302)');
 }
 
@@ -214,7 +214,7 @@ else ok('No placeholder / wrong-game leftovers in user-facing src');
 // 5) Desktop/mobile structural sanity — key pages exist
 const mustExist = [
   'index.html',
-  path.join('products', 'bodycam-cheats', 'index.html'),
+  path.join('products', 'wardogs-cheats', 'index.html'),
   path.join('blog', 'index.html'),
   path.join('faq', 'index.html'),
   path.join('support', 'index.html'),
@@ -282,7 +282,7 @@ const primary = htmlFiles.filter((f) => {
     rel === 'support/index.html' ||
     rel === 'reviews/index.html' ||
     rel === 'blog/index.html' ||
-    rel === 'products/bodycam-cheats/index.html' ||
+    rel === 'products/wardogs-cheats/index.html' ||
     rel === 'about/index.html' ||
     rel === 'privacy/index.html' ||
     rel === 'terms/index.html'
@@ -322,26 +322,26 @@ for (const file of astroFiles) {
 if (emptyAlt) fail('Images compressed + alt', `${emptyAlt} ResponsiveImage empty alt(s)`);
 else ok('No empty ResponsiveImage alt attributes detected');
 
-// 8) Critical bodycam cheats SEO guards
+// 8) Critical wardogs cheats SEO guards
 const homeHtml = path.join(dist, 'index.html');
 if (fs.existsSync(homeHtml)) {
   const home = read(homeHtml);
   const title = (home.match(/<title[^>]*>([^<]*)<\/title>/i) || [, ''])[1];
   const h1 = (home.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [, ''])[1].replace(/<[^>]+>/g, '').trim();
-  const hasBrand = (s) => /bodycam Cheats|bodycam/i.test(s);
-  if (!hasBrand(title)) fail('Head query SEO', `homepage title missing bodycam Cheats brand: ${title}`);
-  else if (!hasBrand(h1)) fail('Head query SEO', `homepage H1 missing bodycam Cheats brand: ${h1}`);
-  else ok('Homepage title + H1 contain bodycam Cheats');
+  const hasBrand = (s) => /wardogs Cheats|wardogs/i.test(s);
+  if (!hasBrand(title)) fail('Head query SEO', `homepage title missing wardogs Cheats brand: ${title}`);
+  else if (!hasBrand(h1)) fail('Head query SEO', `homepage H1 missing wardogs Cheats brand: ${h1}`);
+  else ok('Homepage title + H1 contain wardogs Cheats');
 }
-const hubHtml = path.join(dist, 'products', 'bodycam-cheats', 'index.html');
+const hubHtml = path.join(dist, 'products', 'wardogs-cheats', 'index.html');
 if (fs.existsSync(hubHtml)) {
   const hub = read(hubHtml);
   const title = (hub.match(/<title[^>]*>([^<]*)<\/title>/i) || [, ''])[1];
   const h1 = (hub.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [, ''])[1].replace(/<[^>]+>/g, '').trim();
-  const hasBrand = (s) => /bodycam Cheats|bodycam/i.test(s);
-  if (!hasBrand(title)) fail('Head query SEO', `products hub title missing bodycam Cheats brand: ${title}`);
-  else if (!hasBrand(h1)) fail('Head query SEO', `products hub H1 missing bodycam Cheats brand: ${h1}`);
-  else ok('Products hub title + H1 contain bodycam Cheats');
+  const hasBrand = (s) => /wardogs Cheats|wardogs/i.test(s);
+  if (!hasBrand(title)) fail('Head query SEO', `products hub title missing wardogs Cheats brand: ${title}`);
+  else if (!hasBrand(h1)) fail('Head query SEO', `products hub H1 missing wardogs Cheats brand: ${h1}`);
+  else ok('Products hub title + H1 contain wardogs Cheats');
 }
 const sitemap0 = path.join(dist, 'sitemap-0.xml');
 if (fs.existsSync(sitemap0)) {
@@ -376,30 +376,30 @@ else if (!/run_worker_first\s*=\s*true/.test(read(wranglerFile))) {
   fail('Host 301 worker', 'wrangler.toml must set assets.run_worker_first = true');
 } else ok('Cloudflare Worker host redirect entry wired');
 if (fs.existsSync(path.join(dist, 'blog', 'patch-day', 'index.html')) &&
-    fs.existsSync(path.join(dist, 'blog', 'anti-cheat-error', 'index.html'))) {
-  ok('patch-day and anti-cheat-error blog pages built');
+    fs.existsSync(path.join(dist, 'blog', 'eac-error', 'index.html'))) {
+  ok('patch-day and eac-error blog pages built');
 } else {
-  fail('Slug rename', 'patch-day / anti-cheat-error pages missing from dist');
+  fail('Blog routes', 'patch-day / eac-error pages missing from dist');
 }
 
 // 8a) No legacy Rob Run / rebrand gameplay filenames in HTML
-const approvedBlogImg = /^\/images\/blog\/bodycam-/i;
+const approvedBlogImg = /^\/images\/blog\/wardogs-/i;
 let legacyImgHit = false;
 for (const file of walk(dist, ['.html'])) {
   const html = read(file);
   const matches = html.match(/\/images\/blog\/[a-z0-9-]+\.webp/gi) ?? [];
   for (const src of matches) {
     if (!approvedBlogImg.test(src)) {
-      fail('On-domain media', `Non-bodycam blog image ${src} in ${path.relative(dist, file)} — npm run build`);
+      fail('On-domain media', `Non-wardogs blog image ${src} in ${path.relative(dist, file)} — npm run build`);
       legacyImgHit = true;
       break;
     }
   }
   if (legacyImgHit) break;
 }
-if (!legacyImgHit) ok('Blog images use bodycam-* assets only');
+if (!legacyImgHit) ok('Blog images use wardogs-* assets only');
 
-// 8b) No third-party Supabase hosts in public HTML (OG/LCP should be on-domain)
+// 8b) Supplied Wardogs media may be hosted in the dedicated public Supabase library.
 const pagesToScanForCdn = [
   path.join(dist, 'index.html'),
   path.join(dist, 'blog', 'buy-guide', 'index.html'),
@@ -407,12 +407,13 @@ const pagesToScanForCdn = [
 ];
 for (const pagePath of pagesToScanForCdn) {
   if (!fs.existsSync(pagePath)) continue;
-  if (/supabase\.co/i.test(read(pagePath))) {
-    fail('On-domain media', `Supabase URL in ${path.relative(dist, pagePath)} — run localize covers`);
+  const externalMediaUrls = read(pagePath).match(/https:\/\/[^"'\s<>]+supabase\.co\/[^"'\s<>]+/gi) ?? [];
+  if (externalMediaUrls.some((url) => !url.startsWith('https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/wardogs/'))) {
+    fail('Wardogs media', `Unexpected Supabase library in ${path.relative(dist, pagePath)}`);
   }
 }
 if (pagesToScanForCdn.some((p) => fs.existsSync(p))) {
-  ok('Key pages serve OG/operator images from this domain');
+  ok('Key pages use approved Wardogs media library URLs');
 }
 
 // 9) Internal links resolve to built HTML (no broken same-origin paths)

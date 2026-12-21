@@ -1,4 +1,4 @@
-# Content style (buymarathoncheats.com)
+# Content style (buywardogscheats.com)
 
 Write like a knowledgeable player explaining the product, not like SEO filler.
 
@@ -17,7 +17,7 @@ Write like a knowledgeable player explaining the product, not like SEO filler.
 
 ## Product honesty
 
-- Match copy to tier lists on `/products/marathon-cheats/` and to mod menu screenshots.
+- Match copy to tier lists on `/products/wardogs-cheats/` and to mod menu screenshots.
 - “Online” on the status banner means a maintained build for the current patch, not zero ban risk.
 - HWID spoofer and UGC are recovery utilities, not combat cheats.
 

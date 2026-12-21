@@ -12,7 +12,7 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     links: [
       { href: '/blog/buy-guide/', label: 'Subscription worth it?' },
       { href: '/blog/lite-vs-pro/', label: 'Lite vs Pro' },
-      { href: '/products/bodycam-cheats/', label: 'Products hub' },
+      { href: '/products/wardogs-cheats/', label: 'Products hub' },
       { href: '/status/', label: 'Loader status' },
       { href: '/blog/use-codes/', label: 'After checkout setup' },
     ],
@@ -23,17 +23,17 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     links: [
       { href: '/blog/esp/', label: 'ESP guide' },
       { href: '/blog/aimbot/', label: 'Soft aim' },
-      { href: '/blog/bodycam-combat-assist-esp-explained/', label: 'Aim + ESP overview' },
+      { href: '/blog/wardogs-combat-assist-esp-explained/', label: 'Aim + ESP overview' },
       { href: '/blog/map-overlay/', label: 'Map overlay' },
-      { href: '/products/bodycam-cheats/lite/', label: 'Buy Lite ESP' },
-      { href: '/products/bodycam-cheats/pro/', label: 'Buy Pro' },
+      { href: '/products/wardogs-cheats/lite/', label: 'Buy Lite ESP' },
+      { href: '/products/wardogs-cheats/pro/', label: 'Buy Pro' },
     ],
   },
   {
     id: 'safety',
     title: 'Safety & anti-cheat',
     links: [
-      { href: '/blog/are-bodycam-cheats-safe/', label: 'Ban risk before buy' },
+      { href: '/blog/are-wardogs-cheats-safe/', label: 'Ban risk before buy' },
       { href: '/status/', label: 'status page' },
       { href: '/blog/patch-day/', label: 'Patch day' },
       { href: '/blog/eac-error/', label: 'anti-cheat errors' },
@@ -44,9 +44,9 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     title: 'HWID & accounts',
     links: [
       { href: '/blog/hwid/', label: 'HWID guide' },
-      { href: '/products/bodycam-cheats/hwid-spoofer/', label: 'HWID spoofer' },
-      { href: '/products/bodycam-cheats/ugc/', label: 'UGC appeals' },
-      { href: '/blog/bodycam-accounts/', label: 'Accounts after ban' },
+      { href: '/products/wardogs-cheats/hwid-spoofer/', label: 'HWID spoofer' },
+      { href: '/products/wardogs-cheats/ugc/', label: 'UGC appeals' },
+      { href: '/blog/wardogs-accounts/', label: 'Accounts after ban' },
     ],
   },
 ];

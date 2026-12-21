@@ -1,17 +1,17 @@
 import type { BlogPostFull } from './types';
 
-export const areIsleCheatsSafePost: BlogPostFull = {
+export const areWardogsCheatsSafePost: BlogPostFull = {
   tag: 'Guides',
-  title: 'Are Bodycam Cheats Safe? Honest Ban Risk Before You Buy',
-  slug: 'are-bodycam-cheats-safe',
+  title: 'Are Wardogs Cheats Safe? Honest Ban Risk Before You Buy',
+  slug: 'are-wardogs-cheats-safe',
   featured: true,
-  seoTitle: 'Are Bodycam Cheats Safe? | Ban Risk and Responsible Use',
-  image: '/images/blog/bodycam-shot-2.webp',
-  imageAlt: 'Bodycam hunt with ESP overlays on PC',
-  desc: 'What safe means on buybodycamcheats.org: maintained builds, honest status labels, HWID vs account bans, and how to use overlays without hype or fake guarantees.',
+  seoTitle: 'Are Wardogs Cheats Safe? | Ban Risk and Responsible Use',
+  image: '/images/blog/wardogs-shot-2.webp',
+  imageAlt: 'Wardogs hunt with ESP overlays on PC',
+  desc: 'What safe means on cheat-wardogs.net: maintained builds, honest status labels, HWID vs account bans, and how to use overlays without hype or fake guarantees.',
   date: 'Dec 12, 2026',
   readTime: '7 min read',
-  author: 'Alex Mercer',
+  author: 'Editorial team',
   faqs: [
     {
       q: 'Does safe mean I cannot be banned?',
@@ -29,11 +29,11 @@ export const areIsleCheatsSafePost: BlogPostFull = {
   body: [
     {
       type: 'p',
-      text: 'If you are comparing Bodycam cheats before checkout, you want two answers: will this run on my PC today, and what happens if EAC or a report goes wrong. This page is both, without fear bait and without promising invisibility.',
+      text: 'If you are comparing Wardogs cheats before checkout, you want two answers: will this run on my PC today, and what happens if EAC or a report goes wrong. This page is both, without fear bait and without promising invisibility.',
     },
     {
       type: 'p',
-      text: 'Check [status page](/status/), read the sections below, then open the [products hub](/products/bodycam-cheats/) when you are fine with how we ship and update builds.',
+      text: 'Check [status page](/status/), read the sections below, then open the [products hub](/products/wardogs-cheats/) when you are fine with how we ship and update builds.',
     },
     {
       type: 'h2',
@@ -41,7 +41,7 @@ export const areIsleCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Safety on buybodycamcheats.org is about process: encrypted portal delivery, Online / Updating / Offline labels, and builds retested after Bodycam Steam updates. It is not a promise that anti-cheat will never react.',
+      text: 'Safety on cheat-wardogs.net is about process: encrypted portal delivery, Online / Updating / Offline labels, and builds retested after Wardogs Steam updates. It is not a promise that anti-cheat will never react.',
     },
     {
       type: 'ul',
@@ -54,7 +54,7 @@ export const areIsleCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Loader layout and external vs internal risk are in [external delivery](/blog/external/) and [undetected labels](/blog/undetected-bodycam-cheats/). Helpful context, not immunity from platform rules.',
+      text: 'Loader layout and external vs internal risk are in [external delivery](/blog/external/) and [undetected labels](/blog/undetected-wardogs-cheats/). Helpful context, not immunity from platform rules.',
     },
     {
       type: 'h2',
@@ -62,11 +62,11 @@ export const areIsleCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Buy for the job, not the longest feature list. Player and operator ESP plus map overlay cover most grow and hunt problems. Aim assist and soft aim are for when you already see fights but lose in melee. Skin preview, UGC appeals, and HWID tools are separate products with separate checkouts.',
+      text: 'Buy for the job, not the longest feature list. Player and operator ESP plus map overlay cover most match-awareness and positioning questions. Aim assist and soft aim are for when you already see fights but lose in melee. Skin preview, UGC appeals, and HWID tools are separate products with separate checkouts.',
     },
     {
       type: 'p',
-      text: 'Module lists live on [product details](/products/bodycam-cheats/details/) and in the [feature overview](/blog/features/). Calm ESP presets often survive longer sessions than turning on every combat toggle day one.',
+      text: 'Module lists live on [product details](/products/wardogs-cheats/details/) and in the [feature overview](/blog/features/). Calm ESP presets often survive longer sessions than turning on every combat toggle day one.',
     },
     {
       type: 'h2',
@@ -83,14 +83,14 @@ export const areIsleCheatsSafePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'Separate license from the main cheat. Checkout on the [HWID product page](/products/bodycam-cheats/hwid-spoofer/).',
+        'Separate license from the main cheat. Checkout on the [HWID product page](/products/wardogs-cheats/hwid-spoofer/).',
         'Follow the guide step by step. Do not stack random cleaners from unknown sites.',
         'We do not guarantee unbans or that past sanctions disappear.',
       ],
     },
     {
       type: 'p',
-      text: 'Appeal organization is [UGC](/products/bodycam-cheats/ugc/). Compare paths in [HWID vs new account](/blog/hwid/).',
+      text: 'Appeal organization is [UGC](/products/wardogs-cheats/ugc/). Compare paths in [HWID vs new account](/blog/hwid/).',
     },
     {
       type: 'h2',
@@ -118,7 +118,7 @@ export const areIsleCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Good sessions start with status, a fresh portal download, and presets you already tested. When Bodycam patches, expect Updating until a compatible build returns Online.',
+      text: 'Good sessions start with status, a fresh portal download, and presets you already tested. When Wardogs patches, expect Updating until a compatible build returns Online.',
     },
     {
       type: 'ul',
@@ -131,17 +131,17 @@ export const areIsleCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'We support Windows 10 and 11 with Bodycam on Steam. Close conflicting overlays on first launch. More setup detail: [features](/blog/features/) and [portal access](/blog/use-codes/).',
+      text: 'We support Windows 10 and 11 with Wardogs on Steam. Close conflicting overlays on first launch. More setup detail: [features](/blog/features/) and [portal access](/blog/use-codes/).',
     },
     {
       type: 'cta',
       title: 'Ready when support confirms availability',
       text: 'Compare modules on the products hub. Checkout when you accept the risk and support confirms availability.',
-      href: '/products/bodycam-cheats/',
+      href: '/products/wardogs-cheats/',
     },
     {
       type: 'p',
-      text: 'Related: [patch-day checklist](/blog/patch-day/) · [status labels](/blog/bodycam-anti-cheat-undetected/) · [buy guide](/blog/buy-guide/).',
+      text: 'Related: [patch-day checklist](/blog/patch-day/) · [status labels](/blog/wardogs-anti-cheat-undetected/) · [buy guide](/blog/buy-guide/).',
     },
   ],
 };

@@ -31,7 +31,7 @@ Disallow: /
 User-agent: CCBot
 Disallow: /
 
-Sitemap: https://buybodycamcheats.org/sitemap-index.xml
+Sitemap: https://cheat-wardogs.net/sitemap-index.xml
 
-# LLM site map: https://buybodycamcheats.org/llms.txt
-# RSS: https://buybodycamcheats.org/rss.xml
+# LLM site map: https://cheat-wardogs.net/llms.txt
+# RSS: https://cheat-wardogs.net/rss.xml

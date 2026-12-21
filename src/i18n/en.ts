@@ -6,11 +6,11 @@ const productBase = PRODUCT_BASE;
 
 export const en: Translations = {
   site: {
-    name: 'Bodycam cheats',
-    domain: 'buybodycamcheats.org',
-    title: 'Bodycam cheats | ESP, aim assist & spoofer',
+    name: 'Wardogs cheats',
+    domain: 'cheat-wardogs.net',
+    title: 'Wardogs Cheat | ESP, Soft Aim & Utilities',
     description:
-    'operator and player ESP, optional aim assist, and utilities for bodycam on PC. Check status after anti-cheat patches, then grab Lite or Pro when we are online.',
+    'operator and player ESP, optional aim assist, and utilities for wardogs on PC. Check status after anti-cheat patches, then grab Lite or Pro when we are online.',
     discord: PRIMARY_CHECKOUT_PATH,
   },
   nav: [
@@ -24,14 +24,14 @@ export const en: Translations = {
   hero: {
     status: 'Check current availability',
     eyebrow: '',
-    title: 'Bodycam cheats for PC: ESP, Aim Settings & Updates',
+    title: 'Wardogs Cheat for PC: ESP, Aim Settings & Updates',
     subtitle:
-      'Compare Bodycam ESP, aim controls and separate utilities for Windows PC. Check the current feature list, compatibility and purchase terms with support after game updates.',
+      'Buy Windows undetected hacks featuring ESP, movement assistance, and soft aim. Explore additional products like HWID, UGC, and Skin Preview, with Cloud DMA and Spoofer available for separate purchase. Check the latest game status after every update and buy when your selected product is online.',
     ctaPrimary: 'Get access',
     ctaPrimaryHref: PRIMARY_CHECKOUT_PATH,
     ctaDiscord: 'Shop products',
-    modesLabel: 'bodycam game modes',
-    modes: ['Wingman', 'Team Deathmatch', 'Deathmatch', 'Zombies'],
+    modesLabel: 'wardogs game modes',
+    modes: ['Solo', 'Squads', 'Objective', 'Custom Matches'],
     metrics: [
       { label: 'Capture settings', strong: 'Test locally' },
       { label: 'Patch status', strong: 'Ask support' },
@@ -41,7 +41,7 @@ export const en: Translations = {
   },
   features: {
     eyebrow: 'Features',
-    title: 'What you get with Bodycam cheats',
+    title: 'What you get with Wardogs cheats',
     subtitle:
       'Explore player ESP, radar, aim controls and separate utilities. Confirm the current features, availability and license terms before checkout.',
     items: [
@@ -56,7 +56,7 @@ export const en: Translations = {
           'Saved settings for different weapons and distances',
           'Humanized delay sliders and visibility checks',
         ],
-        tags: ['bodycam script', 'aim assist', 'movement macro bodycam', 'speed assist bodycam', 'strike timing control macros'],
+        tags: ['wardogs script', 'aim assist', 'movement macro wardogs', 'speed assist wardogs', 'strike timing control macros'],
         bento: 'sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-1',
       },
       {
@@ -68,7 +68,7 @@ export const en: Translations = {
           'Health and distance readouts',
           'Team filters and distance caps',
         ],
-        tags: ['bodycam esp', 'player esp', 'distance esp', 'team markers', 'radar awareness'],
+        tags: ['wardogs esp', 'player esp', 'distance esp', 'team markers', 'radar awareness'],
         bento: 'sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-1',
       },
       {
@@ -101,7 +101,7 @@ export const en: Translations = {
           'Trigger Bot: Fire when the crosshair lands on a target',
           'Stream Proof: Hide overlays from OBS capture',
         ],
-        tags: ['bodycam radar', '2d radar bodycam', 'radar bodycam', 'skin changer', 'trigger bot'],
+        tags: ['wardogs radar', '2d radar wardogs', 'radar wardogs', 'skin changer', 'trigger bot'],
         bento: 'sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:col-start-1 lg:row-start-3',
       },
       {
@@ -145,15 +145,15 @@ export const en: Translations = {
   },
   whyUs: {
     eyebrow: 'Why us',
-    title: 'Why buyers stick with buybodycamcheats.org',
+    title: 'Why buyers stick with cheat-wardogs.net',
     subtitle:
       'Dead loaders and maxed sliders get people banned. We post status when patches land, ship calm defaults, and reply to tickets with steps that work.',
-    usLabel: 'Bodycam cheats',
+    usLabel: 'Wardogs cheats',
     otherLabel: 'Typical provider',
     rows: [
       {
         title: 'Patch-day loader updates',
-        desc: 'We push builds within hours of bodycam patches. Glance at status before you queue.',
+        desc: 'We push builds within hours of wardogs patches. Glance at status before you queue.',
       },
       {
         title: 'Humanized aim & delays',
@@ -165,7 +165,7 @@ export const en: Translations = {
       },
       {
         title: 'External loader + stream proof',
-        desc: 'Overlay suite with OBS-safe modes—no risky DLL injection into the bodycam process like legacy providers still sell.',
+        desc: 'Overlay suite with OBS-safe modes—no risky DLL injection into the wardogs process like legacy providers still sell.',
       },
       {
         title: 'Cloud preset sync',
@@ -180,7 +180,7 @@ export const en: Translations = {
       {
         value: '<24h',
         title: 'Patch turnaround',
-        desc: 'Average time to ship a loader build after major bodycam or anti-cheat changes.',
+        desc: 'Average time to ship a loader build after major wardogs or anti-cheat changes.',
       },
       {
         value: '24/7',
@@ -190,7 +190,7 @@ export const en: Translations = {
       {
         value: '300+',
         title: 'Active users',
-        desc: 'bodycam PC players running ESP, aim assist and utilities from buybodycamcheats.org.',
+        desc: 'wardogs PC players running ESP, aim assist and utilities from cheat-wardogs.net.',
       },
     ],
   },
@@ -217,20 +217,20 @@ export const en: Translations = {
       },
       {
         step: 'Step 3',
-        title: 'Verify status & play bodycam',
-        desc: 'Check the status page banner, launch bodycam, and play with cloud-backed profiles saved in the portal.',
+        title: 'Verify status & play wardogs',
+        desc: 'Check the status page banner, launch wardogs, and play with cloud-backed profiles saved in the portal.',
       },
     ],
   },
   compatibility: {
     eyebrow: 'Platform support',
     title: 'Runs on your rig.',
-    subtitle: 'Check the status page banner before launching bodycam after updates.',
-    items: ['Windows 10 & 11', 'bodycam', 'anti-cheat (anti-cheat) ready', 'Patch-ready status', 'Auto updater', 'Instant delivery', 'live support', 'HWID spoofer', 'External cheat loader'],
+    subtitle: 'Check the status page banner before launching wardogs after updates.',
+    items: ['Windows 10 & 11', 'wardogs', 'Check game compatibility', 'Patch-ready status', 'Auto updater', 'Confirm delivery terms', 'live support', 'HWID spoofer', 'External cheat loader'],
   },
   cheats: {
     eyebrow: 'Combat access',
-    title: 'Bodycam cheats: Features, Pricing & Access',
+    title: 'Wardogs cheats: Features, Pricing & Access',
     subtitle: 'Lite is awareness, Pro adds aim and strike timing help. Check status before you queue.',
     viewAll: 'Shop all products',
     explore: 'Get access',
@@ -239,7 +239,7 @@ export const en: Translations = {
         badge: 'Available',
         tier: 'Lite',
         name: 'Lite',
-        title: 'bodycam Lite — ESP & Radar for PC',
+        title: 'wardogs Lite — ESP & Radar for PC',
         desc: 'Player ESP, spawn timers, radar, and FOV. Info on screen without anything moving your crosshair for you.',
         features: ['Player & spawn timer ESP', 'Radar overlay', 'FOV hack', 'Stream-proof mode'],
         more: 18,
@@ -250,7 +250,7 @@ export const en: Translations = {
         badge: 'Popular',
         tier: 'Pro',
         name: 'Pro',
-        title: 'bodycam Pro — ESP, Scripts & Combat Tools',
+        title: 'wardogs Pro — ESP, Scripts & Combat Tools',
         desc: 'Everything in Lite plus aim assist, target priority, and strike timing profiles. The usual pick if you play invasion or pubs most nights.',
         features: ['All awareness modules', 'Script & aim assist', 'Recoil profiles', 'Target priority'],
         more: 28,
@@ -261,7 +261,7 @@ export const en: Translations = {
   },
   products: {
     eyebrow: 'Products',
-    title: 'All bodycam Hack Products & Utilities',
+    title: 'All wardogs Hack Products & Utilities',
     subtitle:
       'Combat tiers plus HWID spoofer, UGC, loadout preview, and Cloud DMA. Each page lists what you get before checkout.',
     viewAll: 'Shop all products',
@@ -271,9 +271,9 @@ export const en: Translations = {
       {
         badge: 'Available',
         category: 'System utility',
-        title: 'bodycam HWID Spoofer — Reset Hardware After anti-cheat (anti-cheat) Ban',
+        title: 'wardogs HWID Spoofer — Reset Hardware After anti-cheat (anti-cheat) Ban',
         subtitle: 'HWID spoofer for PC after a anti-cheat hardware flag',
-        desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after anti-cheat flags your machine—portal setup included before you relaunch through the bodycam.',
+        desc: 'This HWID spoofer rotates disk serials, MAC addresses and GPU IDs after anti-cheat flags your machine—portal setup included before you relaunch through the wardogs.',
         features: [
           'Spoofer & cleanup tools',
           'Serial profile rotation',
@@ -287,9 +287,9 @@ export const en: Translations = {
       {
         badge: 'Available',
         category: 'Account recovery',
-        title: 'bodycam UGC — bodycam Account Recovery',
-        subtitle: 'Appeals for banned bodycam accounts',
-        desc: 'Buy bodycam UGC recovery tools for platform holds, anti-cheat bans, and platform or anti-cheat restrictions—custom appeal workflows, case docs and status tracking.',
+        title: 'wardogs UGC — wardogs Account Recovery',
+        subtitle: 'Appeals for banned wardogs accounts',
+        desc: 'Buy wardogs UGC recovery tools for platform holds, anti-cheat bans, and platform or anti-cheat restrictions—custom appeal workflows, case docs and status tracking.',
         features: [
           'Custom appeal workflows',
           'Dispute automation',
@@ -336,7 +336,7 @@ export const en: Translations = {
   },
   blog: {
     eyebrow: 'Blog',
-    title: 'bodycam Hack Buy Guides',
+    title: 'wardogs Hack Buy Guides',
     subtitle: 'Tier picks, ESP tuning, loader setup, and what to do on patch day. Written for buyers, not search bots.',
     latestTitle: 'Guides for buyers',
     latestSubtitle: 'Pick a tier, pay safely, and launch the loader without guessing what each module does.',
@@ -352,28 +352,28 @@ export const en: Translations = {
     items: [
       {
         tag: 'Guides',
-        title: 'bodycam console codes vs live-match loaders',
+        title: 'wardogs console codes vs live-match loaders',
         slug: 'cheat-codes',
         image: '/images/blog/cheat-codes.png',
-        desc: 'Learn the difference between host controls, normal game settings and separate third-party software for Bodycam matches.',
+        desc: 'Learn the difference between host controls, normal game settings and separate third-party software for Wardogs matches.',
         date: 'Aug 20, 2026',
         readTime: '10 min read',
       },
       {
         tag: 'Guides',
-        title: 'From practice commands to live bodycam ESP & script',
+        title: 'From practice commands to live wardogs ESP & script',
         slug: 'console-tips',
         image: '/images/blog/console-tips.png',
-        desc: 'Moving from practice lobbies to community servers? Compare Lite ESP with Pro script options before you buy for live bodycam queues.',
+        desc: 'Moving from practice lobbies to community servers? Compare Lite ESP with Pro script options before you buy for live wardogs queues.',
         date: 'Aug 19, 2026',
         readTime: '6 min read',
       },
       {
         tag: 'Setup',
-        title: 'How to get Bodycam cheats working after checkout',
+        title: 'How to get Wardogs cheats working after checkout',
         slug: 'use-codes',
         image: '/images/blog/use-codes.png',
-        desc: 'Bought Bodycam software? Review the delivery steps, supported PC setup and compatibility checks before launching it.',
+        desc: 'Bought Wardogs software? Review the delivery steps, supported PC setup and compatibility checks before launching it.',
         date: 'Aug 18, 2026',
         readTime: '7 min read',
       },
@@ -388,7 +388,7 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'Private loader vs debug commands on live bodycam servers',
+        title: 'Private loader vs debug commands on live wardogs servers',
         slug: 'console-cmds',
         image: '/images/blog/console-cmds.png',
         desc: 'Private match admin tools do not work on servers you do not own. Why buyers choose a private loader with ESP and script—tiers, checkout and portal access.',
@@ -397,7 +397,7 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'bodycam Lite vs Pro: which tier fits your queues',
+        title: 'wardogs Lite vs Pro: which tier fits your queues',
         slug: 'lite-vs-pro',
         image: '/images/blog/lite-vs-pro.png',
         desc: 'Lite is ESP and radar. Pro adds script, aim assist, and strike timing control macros. Side-by-side list before you checkout for invasion or community servers.',
@@ -406,7 +406,7 @@ export const en: Translations = {
       },
       {
         tag: 'Setup',
-        title: 'bodycam Pro scripts and strike timing control macros explained',
+        title: 'wardogs Pro scripts and strike timing control macros explained',
         slug: 'script',
         image: '/images/blog/combat assist.png',
         desc: 'What aim assist, target priority, and timing profiles do on Pro, and how to tune them without obvious snap aim on live servers.',
@@ -415,7 +415,7 @@ export const en: Translations = {
       },
       {
         tag: 'Setup',
-        title: 'bodycam Lite ESP and radar setup after purchase',
+        title: 'wardogs Lite ESP and radar setup after purchase',
         slug: 'esp',
         image: '/images/blog/esp.png',
         desc: 'Review setup steps, product compatibility and the difference between Lite awareness and Pro aim options.',
@@ -424,7 +424,7 @@ export const en: Translations = {
       },
       {
         tag: 'Setup',
-        title: 'bodycam FOV widen with ESP on Lite and Pro',
+        title: 'wardogs FOV widen with ESP on Lite and Pro',
         slug: 'fov',
         image: '/images/blog/fov.png',
         desc: 'FOV widening ships on Lite and stays on Pro. How much to push the slider before public server fights start to look unnatural.',
@@ -433,10 +433,10 @@ export const en: Translations = {
       },
       {
         tag: 'Guides',
-        title: 'Buy bodycam Loadout preview / Unlock All utility',
+        title: 'Buy wardogs Loadout preview / Unlock All utility',
         slug: 'skins',
         image: '/images/blog/skins.png',
-        desc: 'Buy bodycam Loadout preview standalone or bundled with Pro. Preview cosmetic skins and emotes locally—see what you get and where to check out.',
+        desc: 'Buy wardogs Loadout preview standalone or bundled with Pro. Preview cosmetic skins and emotes locally—see what you get and where to check out.',
         date: 'Aug 14, 2026',
         readTime: '6 min read',
       },
@@ -445,16 +445,16 @@ export const en: Translations = {
         title: 'Security patch day checklist before checkout',
         slug: 'security-patch',
         image: '/images/blog/security-patch.png',
-        desc: 'bodycam or anti-cheat patch just dropped? Check status page, pick the right tier and buy safely—patch-day checklist for checkout and first launch.',
+        desc: 'wardogs or anti-cheat patch just dropped? Check status page, pick the right tier and buy safely—patch-day checklist for checkout and first launch.',
         date: 'Aug 13, 2026',
         readTime: '5 min read',
       },
       {
         tag: 'Guides',
-        title: 'Buy bodycam HWID Spoofer after a ban',
+        title: 'Buy wardogs HWID Spoofer after a ban',
         slug: 'hwid',
         image: '/images/blog/hwid.png',
-        desc: 'Hardware flagged after a anti-cheat ban? Buy bodycam HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at buybodycamcheats.org.',
+        desc: 'Hardware flagged after a anti-cheat ban? Buy wardogs HWID Spoofer, compare it to a new account, and see when UGC appeal help fits. Checkout at cheat-wardogs.net.',
         date: 'Aug 13, 2026',
         readTime: '7 min read',
       },
@@ -481,22 +481,22 @@ export const en: Translations = {
         title: 'Security errors vs buying UGC recovery / HWID help',
         slug: 'security-error',
         image: '/images/blog/external.png',
-        desc: 'anti-cheat failed to initialize is usually not a ban. Quick checks first, then when to buy UGC appeal workflows or HWID Spoofer. Then get access to Bodycam cheats.',
+        desc: 'anti-cheat failed to initialize is usually not a ban. Quick checks first, then when to buy UGC appeal workflows or HWID Spoofer. Then get access to Wardogs cheats.',
         date: 'Aug 11, 2026',
         readTime: '6 min read',
       },
       {
         tag: 'Guides',
-        title: 'Buy external Bodycam cheats: safer loader delivery',
+        title: 'Buy external Wardogs cheats: safer loader delivery',
         slug: 'external',
         image: '/images/blog/external.png',
-        desc: 'Why buyers choose external Bodycam cheats: private loader, portal updates and cloud configs. Compare products and get access instead of risky free downloads.',
+        desc: 'Why buyers choose external Wardogs cheats: private loader, portal updates and cloud configs. Compare products and get access instead of risky free downloads.',
         date: 'Aug 11, 2026',
         readTime: '7 min read',
       },
       {
         tag: 'Setup',
-        title: 'Buy stream-proof Bodycam cheats for creators',
+        title: 'Buy stream-proof Wardogs cheats for creators',
         slug: 'stream-proof',
         image: '/images/blog/stream-proof.png',
         desc: 'Test OBS and Discord capture before you go live. Stream-proof modes on Lite and Pro for creators who still need overlays on their own screen.',
@@ -509,7 +509,7 @@ export const en: Translations = {
     eyebrow: 'The full toolkit',
     title: 'What you actually get',
     subtitle:
-      'Bodycam features for Windows PC. Keep the overlay readable and confirm current compatibility before use.',
+      'Wardogs features for Windows PC. Keep the overlay readable and confirm current compatibility before use.',
     categories: [
       {
         id: 'gameplay',
@@ -541,7 +541,7 @@ export const en: Translations = {
         id: 'spoofers',
         title: 'Spoofers & recovery',
         features: [
-          { title: 'HWID spoofer', desc: 'Hardware ID rotation after an anti-cheat flag—separate checkout from Lite and Pro.' },
+          { title: 'HWID spoofer', desc: 'Hardware ID rotation after an anti-cheat flag—available through the Wardogs checkout.' },
           { title: 'UGC appeals', desc: 'Structured appeal workflows when you need documentation, not magic unbans.' },
         ],
       },
@@ -578,7 +578,7 @@ export const en: Translations = {
         num: '01',
         phase: 'Before purchase',
         title: 'Check anti-cheat status',
-        desc: 'Read the live banner on buybodycamcheats.org before you buy or launch.',
+        desc: 'Read the live banner on cheat-wardogs.net before you buy or launch.',
       },
       {
         num: '02',
@@ -602,7 +602,7 @@ export const en: Translations = {
   },
   fieldNotes: {
     eyebrow: 'Field notes',
-    title: 'Built for how bodycam plays.',
+    title: 'Built for how wardogs plays.',
     items: [
       { num: '01', title: 'Patch-day ready', desc: 'Patch notes hit Support and the portal before the official blog—check before you queue for a session.' },
       { num: '02', title: 'Conservative defaults', desc: 'Start with safe smoothing and ESP ranges, then tune up—not the other way around.' },
@@ -611,7 +611,7 @@ export const en: Translations = {
   },
   support: {
     eyebrow: 'Support',
-    title: 'Bodycam cheats support',
+    title: 'Wardogs cheats support',
     subtitle: 'Loader, HWID, checkout and account help.',
     channels: [
       {
@@ -626,7 +626,7 @@ export const en: Translations = {
         title: 'Products',
         desc: 'Compare utilities, features, and checkout paths before you buy.',
         linkLabel: 'View products',
-        href: '/products/bodycam-cheats/',
+        href: '/products/wardogs-cheats/',
       },
       {
         icon: 'messageCircle',
@@ -650,7 +650,7 @@ export const en: Translations = {
           num: '01',
           icon: 'target',
           title: 'Pick your plan',
-          desc: 'Open a product on the hub, check status page and feature lists, and choose Lite, Pro, or a utility that fits how you play bodycam.',
+          desc: 'Open a product on the hub, check status page and feature lists, and choose Lite, Pro, or a utility that fits how you play wardogs.',
         },
         {
           num: '02',
@@ -665,10 +665,10 @@ export const en: Translations = {
           desc: 'After payment confirms, your buyer portal unlocks the loader, setup guide, and configs. Bookmark the order confirmation link.',
         },
       ],
-      chooseTitle: 'How to choose a bodycam cheat',
+      chooseTitle: 'How to choose a wardogs cheat',
       chooseParagraphs: [
-        'Compare tiers on the <a href="/products/bodycam-cheats/">products hub</a> and open Lite or Pro for screenshots, system requirements, and module lists. Utilities—HWID Spoofer, UGC, Loadout preview, Cloud DMA—have their own checkout paths when you need hardware, appeals, or cosmetics only.',
-        'Check <a href="/status/">status page</a> and key availability before you buy. The status page and homepage banner show when builds were last verified—especially important after bodycam or anti-cheat patches.',
+        'Compare tiers on the <a href="/products/wardogs-cheats/">products hub</a> and open Lite or Pro for screenshots, system requirements, and module lists. Utilities—HWID Spoofer, UGC, Loadout preview, Cloud DMA—have their own checkout paths when you need hardware, appeals, or cosmetics only.',
+        'Check <a href="/status/">status page</a> and key availability before you buy. The status page and homepage banner show when builds were last verified—especially important after wardogs or anti-cheat patches.',
         'This support page covers loader delivery and tickets; <a href="/terms/">Terms of Sale</a> explain refunds and license rules. Read the <a href="/blog/buy-guide/">buying guide</a> if your preferred plan shows offline while a new build is in progress.',
       ],
     },
@@ -683,9 +683,9 @@ export const en: Translations = {
           num: '01',
           label: 'Before you open a ticket',
           steps: [
-            'Check the live <a href="/status/">status banner</a> on the homepage and in the status channel—especially after a bodycam update or anti-cheat patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Check the live <a href="/status/">status banner</a> on the homepage and in the status channel—especially after a wardogs update or anti-cheat patch. If status is offline, wait for the new build instead of forcing an old loader.',
             'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
-            'Have your checkout order ID, Windows version (10 or 11), bodycam build, product tier, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+            'Have your checkout order ID, Windows version (10 or 11), wardogs build, product tier, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
           ],
         },
         {
@@ -693,9 +693,9 @@ export const en: Translations = {
           num: '02',
           label: 'Loader and in-game issues',
           steps: [
-            'Start the loader before bodycam, use the setup guide for your tier, and test on a private or low-pop server with conservative ESP ranges and script smoothing.',
+            'Start the loader before wardogs, use the setup guide for your tier, and test on a private or low-pop server with conservative ESP ranges and script smoothing.',
             'If anti-cheat shows “failed to initialize,” read the <a href="/blog/security-error/">security errors guide</a> on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
-            'For aim or ESP questions, tell support your Bodycam version, Windows setup and the mode you play. No setting guarantees account safety.',
+            'For aim or ESP questions, tell support your Wardogs version, Windows setup and the mode you play. No setting guarantees account safety.',
           ],
         },
         {
@@ -715,7 +715,7 @@ export const en: Translations = {
           steps: [
             'Use the payment email that matches checkout—portal keys are tied to that address.',
             'If login fails, say whether you completed payment, which product slug you bought, and any SmartScreen or antivirus blockers.',
-            'For wrong tier purchased, say whether you bought Lite or Pro before asking for a swap. See the <a href="/products/bodycam-cheats/">products hub</a> first.',
+            'For wrong tier purchased, say whether you bought Lite or Pro before asking for a swap. See the <a href="/products/wardogs-cheats/">products hub</a> first.',
           ],
         },
         {
@@ -743,22 +743,22 @@ export const en: Translations = {
   },
   faq: {
     eyebrow: 'FAQ',
-    title: 'Bodycam cheats FAQ: checkout, tiers, and ban risk',
+    title: 'Wardogs cheats FAQ: checkout, tiers, and ban risk',
     subtitle: 'Tiers, loader delivery, Windows reqs, and what can get you banned. Short answers, no fluff.',
     items: [
       {
         num: '01',
-        q: 'Where do I check if Bodycam cheats are online?',
-        a: 'The status page banner is on buybodycamcheats.org and in the status channel. Always check after a season patch, patch or anti-cheat update.',
+        q: 'Where do I check if Wardogs cheats are online?',
+        a: 'The status page banner is on cheat-wardogs.net and in the status channel. Always check after a season patch, patch or anti-cheat update.',
       },
       {
         num: '02',
         q: 'What happens after I buy?',
-        a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching bodycam.',
+        a: 'Your portal unlocks the loader, setup guide and config library via our secure checkout. Follow the guide before launching wardogs.',
       },
       {
         num: '03',
-        q: 'Can I get banned using third-party Bodycam cheats?',
+        q: 'Can I get banned using third-party Wardogs cheats?',
         a: 'Yes—any modification carries risk. anti-cheat (anti-cheat), server-side checks and matchmaking enforcement keep evolving detection and reports. Read current status and accept the risk before use.',
       },
       {
@@ -774,17 +774,17 @@ export const en: Translations = {
       {
         num: '06',
         q: 'Where are products and utilities listed?',
-        a: 'Hack tiers, HWID Spoofer, UGC and Loadout preview live at buybodycamcheats.org/products/bodycam-cheats with feature lists and checkout via our partner.',
+        a: 'Hack tiers, HWID Spoofer, UGC and Loadout preview live at cheat-wardogs.net/products/wardogs-cheats with feature lists and checkout via our partner.',
       },
     ],
   },
   footer: {
-    tagline: 'Bodycam cheats for PC: Lite ESP, Pro scripts, and utilities. Check status, then checkout at buybodycamcheats.org',
+    tagline: 'Wardogs cheats for PC: Lite ESP, Pro scripts, and utilities. Check status, then checkout at cheat-wardogs.net',
     explore: 'Shop',
     exploreLinks: [
       { href: '/', label: 'What you can buy', ariaLabel: 'Features', scrollTarget: 'features' },
-      { href: '/products/bodycam-cheats/pro/', label: 'Buy the Pro Bodycam cheats', ariaLabel: 'Pro tools' },
-      { href: '/products/bodycam-cheats/', label: 'Shop all products', ariaLabel: 'Products' },
+      { href: '/products/wardogs-cheats/pro/', label: 'Buy the Pro Wardogs cheats', ariaLabel: 'Pro tools' },
+      { href: '/products/wardogs-cheats/', label: 'Shop all products', ariaLabel: 'Products' },
       { href: '/reviews/', label: 'Buyer reviews', ariaLabel: 'Reviews' },
       { href: '/blog/', label: 'Buy guides & tier tips', ariaLabel: 'Blog' },
       { href: '/faq/', label: 'Pre-purchase FAQ', ariaLabel: 'FAQ' },
@@ -799,13 +799,13 @@ export const en: Translations = {
     about: {
       title: 'About Our Cheats Store',
       description:
-        'Meet the team behind buybodycamcheats.org: bodycam Lite and Pro on PC, plus utilities, with honest guides and support after checkout.',
+        'Meet the team behind cheat-wardogs.net: wardogs Lite and Pro on PC, plus utilities, with honest guides and support after checkout.',
       sections: [
         {
           heading: 'ESP, maps & aim assist',
           paragraphs: [
-            'Bodycam cheats (buybodycamcheats.org) is a buyer-focused storefront for bodycam tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
-            'We are not affiliated with the bodycam developers or publishers. Product names on this site describe software categories (ESP, script, utilities), not official game features.',
+            'Wardogs cheats (cheat-wardogs.net) is a buyer-focused storefront for wardogs tools on PC. We publish feature comparisons, setup guides, and honest risk notes so you know what you are buying before checkout.',
+            'We are not affiliated with the wardogs developers or publishers. Product names on this site describe software categories (ESP, script, utilities), not official game features.',
           ],
         },
         {
@@ -825,7 +825,7 @@ export const en: Translations = {
           ],
         },
         {
-          heading: 'How we update after bodycam patches',
+          heading: 'How we update after wardogs patches',
           paragraphs: [
             'season patch days and anti-cheat updates can disable modules until a new build ships. We post status on the homepage banner and in status channel when builds are online, testing, or offline.',
             'When the banner shows offline, do not launch modules. Wait for the updated loader and read the patch day checklist on the blog before you rejoin invasion or community servers.',
@@ -835,23 +835,23 @@ export const en: Translations = {
         {
           heading: 'Proof and self-serve answers',
           paragraphs: [
-            'The FAQ answers feature differences, ban risk, Windows/bodycam requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim smoothing, and utility choice—search there before opening a ticket.',
+            'The FAQ answers feature differences, ban risk, Windows/wardogs requirements, and what happens after checkout. The forum hosts buyer-style Q&A on ESP setup, aim smoothing, and utility choice—search there before opening a ticket.',
             'Product pages include gameplay screenshots updated for current seasons. Reviews are labeled by product (Pro, HWID Spoofer, UGC, Loadout preview) so you can read feedback relevant to your purchase.',
           ],
         },
         {
           heading: 'Support',
           paragraphs: [
-            'Loader errors, HWID Spoofer setup, and checkout questions go through Support tickets (linked on the Support page). Include your order ID, Windows build, bodycam session type, and a screenshot of any error text.',
-            'We aim to respond to loader and checkout tickets within one business day (Monday–Friday, UTC+5). On bodycam patch days, read /status/ before you open a ticket—most “not working” reports are offline builds until we publish an update.',
+            'Loader errors, HWID Spoofer setup, and checkout questions go through Support tickets (linked on the Support page). Include your order ID, Windows build, wardogs session type, and a screenshot of any error text.',
+            'We aim to respond to loader and checkout tickets within one business day (Monday–Friday, UTC+5). On wardogs patch days, read /status/ before you open a ticket—most “not working” reports are offline builds until we publish an update.',
             'For billing or refund policy questions, read the Terms of Sale first—then open a ticket if your case matches the supported refund criteria (fault on our side on a supported setup with the status banner online).',
           ],
         },
         {
           heading: 'Checkout partner & independence',
           paragraphs: [
-            'Payments and card processing run on our checkout partner’s domain—you leave buybodycamcheats.org during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
-            'Bodycam cheats is not affiliated with bodycam developers, or anti-cheat vendors. Product names describe third-party software categories, not official in-game features.',
+            'Payments and card processing run on our checkout partner’s domain—you leave cheat-wardogs.net during purchase. We never store full card numbers on this marketing site; portal access and loader delivery happen after the partner confirms payment.',
+            'Wardogs cheats is not affiliated with wardogs developers, or anti-cheat vendors. Product names describe third-party software categories, not official in-game features.',
           ],
         },
       ],
@@ -859,28 +859,28 @@ export const en: Translations = {
     brand: {
       title: 'Brand kit & link to us',
       description:
-        'Official buybodycamcheats.org name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
+        'Official cheat-wardogs.net name, logo files, preferred anchor text, and citation URLs for reviews, affiliates, and partners.',
       sections: [
         {
           heading: 'Site identity',
           paragraphs: [
-            'Brand name: Bodycam cheats (storefront on buybodycamcheats.org). Canonical URL: https://buybodycamcheats.org/ — always use HTTPS and the pack host (no www).',
-            'One-line description: bodycam PC cheats with Lite ESP/radar and Pro script modules, status page after patches, and setup guides before checkout.',
-            'Primary pillar guides to cite: /blog/compare-bodycam-cheats/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (anti-cheat risk), /faq/ (pre-purchase answers).',
+            'Brand name: Wardogs cheats (storefront on cheat-wardogs.net). Canonical URL: https://cheat-wardogs.net/ — always use HTTPS and the pack host (no www).',
+            'One-line description: wardogs PC cheats with Lite ESP/radar and Pro script modules, status page after patches, and setup guides before checkout.',
+            'Primary pillar guides to cite: /blog/compare-wardogs-cheats/ (comparison), /blog/use-codes/ (loader setup), /blog/ban-risk-official/ (anti-cheat risk), /faq/ (pre-purchase answers).',
           ],
         },
         {
           heading: 'Preferred anchor text',
           paragraphs: [
-            'Use natural anchors: “Bodycam cheats”, “buybodycamcheats.org”, “bodycam Lite and Pro guides”, or the exact article title you are referencing. Avoid misleading anchors such as “official bodycam” or “undetected forever”.',
-            'When linking to a product, point to /products/bodycam-cheats/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
+            'Use natural anchors: “Wardogs cheats”, “cheat-wardogs.net”, “wardogs Lite and Pro guides”, or the exact article title you are referencing. Avoid mwardogsading anchors such as “official wardogs” or “undetected forever”.',
+            'When linking to a product, point to /products/wardogs-cheats/ or the specific tier page (Lite, Pro, utilities) rather than checkout gateways under /go/.',
           ],
         },
         {
           heading: 'Logo assets',
           paragraphs: [
             'SVG mark: /logo.svg · PNG icons: /favicon-192.png, /apple-touch-icon.png. Hotlinking is allowed; do not modify colors or stretch aspect ratio.',
-            'For dark backgrounds, use the default logo. Attribute as “Bodycam cheats (buybodycamcheats.org)” when the logo appears in a review, comparison table, or partner page.',
+            'For dark backgrounds, use the default logo. Attribute as “Wardogs cheats (cheat-wardogs.net)” when the logo appears in a review, comparison table, or partner page.',
           ],
         },
         {
@@ -893,7 +893,7 @@ export const en: Translations = {
         {
           heading: 'Partnership contact',
           paragraphs: [
-            'Review copies, comparison listings, and affiliate requests: email support@buybodycamcheats.org with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
+            'Review copies, comparison listings, and affiliate requests: email support@cheat-wardogs.net with your site URL, audience, and planned anchor text. We do not pay for paid link schemes or PBN placements.',
             'If you publish a hands-on review, mention /reviews/ so buyers can find your write-up when we syndicate quotes.',
           ],
         },
@@ -902,12 +902,12 @@ export const en: Translations = {
     privacy: {
       title: 'Privacy Policy — Data, Cookies & Checkout',
       description:
-        'Privacy policy for buybodycamcheats.org: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
+        'Privacy policy for cheat-wardogs.net: how we handle cookies, analytics, Support tickets, checkout partners, data retention and your rights as a shopper.',
       sections: [
         {
           heading: 'Scope',
           paragraphs: [
-            'This privacy policy covers buybodycamcheats.org—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
+            'This privacy policy covers cheat-wardogs.net—the marketing site, guides, and product pages. It does not govern third-party checkout, payment processing, or your buyer portal; those services have their own policies when you leave our domain.',
             'Last updated: October 2026. We may revise this page when our analytics or support tools change; material updates will be reflected in the date above.',
           ],
         },
@@ -916,7 +916,7 @@ export const en: Translations = {
           paragraphs: [
             'When Google Analytics is enabled, we may receive aggregated metrics such as pages viewed, referral source, device category, browser, and approximate geography. We use this to see which buy guides and product pages help shoppers—not to build individual advertising profiles on this site.',
             'If you open a live support ticket, we see what you send there: Support username, message text, attachments you choose to upload, and any order ID or email you provide for billing lookup.',
-            'We do not ask for your bodycam account password on buybodycamcheats.org. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
+            'We do not ask for your wardogs account password on cheat-wardogs.net. We do not store payment card numbers, CVV codes, or full billing addresses on this domain.',
           ],
         },
         {
@@ -937,7 +937,7 @@ export const en: Translations = {
           paragraphs: [
             'Analytics cookies (when enabled) measure traffic volume. You can block or delete cookies in your browser; the site remains readable without them.',
             'We store theme preference (light or dark) in local storage so your choice persists between visits. That value stays on your device unless you clear site data.',
-            'We do not use advertising cookies on buybodycamcheats.org for retargeting across unrelated websites.',
+            'We do not use advertising cookies on cheat-wardogs.net for retargeting across unrelated websites.',
           ],
         },
         {
@@ -950,7 +950,7 @@ export const en: Translations = {
         {
           heading: 'Security',
           paragraphs: [
-            'buybodycamcheats.org is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
+            'cheat-wardogs.net is served over HTTPS. Do not send payment details or portal passwords through Support tickets; use the official checkout and portal only.',
           ],
         },
         {
@@ -964,40 +964,40 @@ export const en: Translations = {
           heading: 'Your choices and rights',
           paragraphs: [
             'You can opt out of analytics cookies via browser settings or extensions. For portal or billing data held by the checkout provider, contact that provider using the links in your order email.',
-            'For privacy questions about buybodycamcheats.org or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
+            'For privacy questions about cheat-wardogs.net or Support tickets, open a ticket from the Support page. For purchase disputes, see the Terms of Sale.',
           ],
         },
         {
           heading: 'Children',
           paragraphs: [
-            'buybodycamcheats.org is not directed at children under 13, and we do not knowingly collect personal information from children. bodycam is rated for mature audiences; purchasers must comply with bodycam account and local age rules.',
+            'cheat-wardogs.net is not directed at children under 13, and we do not knowingly collect personal information from children. wardogs is rated for mature audiences; purchasers must comply with wardogs account and local age rules.',
           ],
         },
       ],
     },
     terms: {
-      title: 'Bodycam cheats Terms of Sale',
+      title: 'Wardogs cheats Terms of Sale',
       description:
-        'Rules for purchasing bodycam cheat licenses on buybodycamcheats.org—delivery, personal use, refunds, ban risk and acceptable product use.',
+        'Rules for purchasing wardogs cheat licenses on cheat-wardogs.net—delivery, personal use, refunds, ban risk and acceptable product use.',
       sections: [
         {
           heading: 'Agreement',
           paragraphs: [
-            'Last updated: September 2026. By using buybodycamcheats.org or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
+            'Last updated: September 2026. By using cheat-wardogs.net or completing checkout for any product listed here, you agree to these Terms & Conditions and our Privacy Policy.',
           ],
         },
         {
           heading: 'What you purchase',
           paragraphs: [
-            'We sell access to bodycam combat packages and utility tools (HWID Spoofer, UGC, Loadout preview / Unlock All) delivered through a portal and loader for the bodycam on Windows.',
-            'Feature lists on each product page describe what is included at the time of purchase. Modules can change when bodycam or anti-cheat updates.',
+            'We sell access to wardogs combat packages and utility tools (HWID Spoofer, UGC, Loadout preview / Unlock All) delivered through a portal and loader for the wardogs on Windows.',
+            'Feature lists on each product page describe what is included at the time of purchase. Modules can change when wardogs or anti-cheat updates.',
           ],
         },
         {
           heading: 'Checkout and delivery',
           paragraphs: [
-            'Payment and license delivery run on external checkout pages. buybodycamcheats.org does not process or store payment card numbers.',
-            'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching bodycam.',
+            'Payment and license delivery run on external checkout pages. cheat-wardogs.net does not process or store payment card numbers.',
+            'After purchase, use the portal linked from your order flow to download the current loader and setup guide before launching wardogs.',
           ],
         },
         {
@@ -1010,14 +1010,14 @@ export const en: Translations = {
           heading: 'Refunds and purchases',
           paragraphs: [
             'All sales are final once checkout completes. We do not refund change-of-mind purchases, account bans, anti-cheat or account restrictions, or issues caused by ignoring setup guides or running modules while the status banner shows offline.',
-            'If the product does not work as described on a supported setup—bodycam on Windows 10/11, current loader from the portal, and the status page banner showing online when you started—open a ticket on our Support. Include your order ID, Windows version, bodycam build, and screenshots or exact error text from the loader.',
+            'If the product does not work as described on a supported setup—wardogs on Windows 10/11, current loader from the portal, and the status page banner showing online when you started—open a ticket on our Support. Include your order ID, Windows version, wardogs build, and screenshots or exact error text from the loader.',
             'We may, at our discretion, offer a fix, replacement access, or partial/full refund when we confirm a fault on our side. We are not obligated to approve every request.',
           ],
         },
         {
           heading: 'Availability and risk',
           paragraphs: [
-            'Third-party tools for bodycam can conflict with game updates and anti-cheat patches. Matchmaking enforcement may take action against accounts. You use this software at your own risk, including possible bans.',
+            'Third-party tools for wardogs can conflict with game updates and anti-cheat patches. Matchmaking enforcement may take action against accounts. You use this software at your own risk, including possible bans.',
             'Check the homepage status banner before every session. Do not join servers while modules are offline or misaligned after a patch.',
           ],
         },
@@ -1036,31 +1036,31 @@ export const en: Translations = {
       ],
     },
     support: {
-      title: 'Bodycam cheats live support',
+      title: 'Wardogs cheats live support',
       description:
-        'Get live support for bodycam loader errors, HWID Spoofer setup and checkout questions at buybodycamcheats.org.',
+        'Get live support for wardogs loader errors, HWID Spoofer setup and checkout questions at cheat-wardogs.net.',
       sections: [
         {
           heading: 'Before you open a ticket',
           paragraphs: [
-            'Check the status page banner on the homepage and in the status channel—especially after a bodycam update or Security patch. If status is offline, wait for the new build instead of forcing an old loader.',
+            'Check the status page banner on the homepage and in the status channel—especially after a wardogs update or Security patch. If status is offline, wait for the new build instead of forcing an old loader.',
             'Download the loader only from your buyer portal (linked in your order email). Do not run files from DMs, YouTube links, or forum attachments.',
-            'Have your checkout order ID, Windows version (10 or 11), bodycam build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
+            'Have your checkout order ID, Windows version (10 or 11), wardogs build, and a screenshot of the exact error ready. Redact unrelated personal info from screenshots when possible.',
           ],
         },
         {
           heading: 'Loader and in-game issues',
           paragraphs: [
-            'Start the loader before bodycam, use the setup guide tier for your purchase, and test on a private or low-pop server with conservative ESP ranges and aim smoothing.',
+            'Start the loader before wardogs, use the setup guide tier for your purchase, and test on a private or low-pop server with conservative ESP ranges and aim smoothing.',
             'If anti-cheat (anti-cheat) shows “failed to initialize,” read the Security errors guide on the blog first—many cases are driver or overlay conflicts, not a ban. Include whether the issue started right after a patch.',
-            'For aim or ESP questions, tell support your Bodycam version, Windows setup and the mode you play. No setting guarantees account safety.',
+            'For aim or ESP questions, tell support your Wardogs version, Windows setup and the mode you play. No setting guarantees account safety.',
           ],
         },
         {
           heading: 'HWID Spoofer and utilities',
           paragraphs: [
-            'HWID tickets: note whether you are on a fresh bodycam account, if anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching bodycam.',
-            'UGC tickets: describe ban type (bodycam account, anti-cheat (anti-cheat), public server restrictions) and what appeal steps you already tried. UGC tools organize cases—they do not automatically remove bans.',
+            'HWID tickets: note whether you are on a fresh wardogs account, if anti-cheat flagged hardware, and whether you ran the compatibility scan from the spoofer guide. Follow cleanup steps before relaunching wardogs.',
+            'UGC tickets: describe ban type (wardogs account, anti-cheat (anti-cheat), public server restrictions) and what appeal steps you already tried. UGC tools organize cases—they do not automatically remove bans.',
             'Loadout preview tickets: confirm you purchased the utility or Pro that includes it, and whether the issue is preview-only (client-side) versus a loader error.',
           ],
         },
@@ -1083,7 +1083,7 @@ export const en: Translations = {
           heading: 'What to expect from support',
           paragraphs: [
             'Tickets are answered in Support when staff are online—peak times follow EU and US evenings. One ticket per issue keeps threads clear; bump only after 24 hours with new logs if nothing changed.',
-            'We do not provide ban guarantees, server unbans, or instructions to evade bodycam rules. We help with loader delivery, setup, and product behavior described on buybodycamcheats.org.',
+            'We do not provide ban guarantees, server unbans, or instructions to evade wardogs rules. We help with loader delivery, setup, and product behavior described on cheat-wardogs.net.',
           ],
         },
       ],
@@ -1093,9 +1093,9 @@ export const en: Translations = {
     skipLink: 'Skip to main content',
     browseCheats: 'Get access',
     browseCheatsMobile: 'Get access',
-    homeAria: 'Bodycam cheats home',
-    checkoutAria: 'Get access to Bodycam cheats',
-    discordAria: 'Join Bodycam cheats community',
+    homeAria: 'Wardogs cheats home',
+    checkoutAria: 'Get access to Wardogs cheats',
+    discordAria: 'Join Wardogs cheats community',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',
     themeLight: 'Switch to light mode',

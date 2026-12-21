@@ -1,12 +1,12 @@
 /** Checkout destinations keyed by internal product id (affiliate go links). */
-const bodycamCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fbodycam&sf=zadeyo';
-const ugcCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fugc&sf=zadeyo';
-const cloudDmaCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fcloud-dma&sf=zadeyo';
-const skinChangerCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fskin-changer&sf=zadeyo';
-const hwidSpooferCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fhwid-spoofer&sf=zadeyo';
+const wardogsCheckout = 'https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fwardogs&sf=zadeyo';
+const ugcCheckout = wardogsCheckout;
+const cloudDmaCheckout = wardogsCheckout;
+const skinChangerCheckout = wardogsCheckout;
+const hwidSpooferCheckout = wardogsCheckout;
 
 export const CHECKOUT_URLS = {
-  bodycam: bodycamCheckout,
+  wardogs: wardogsCheckout,
   cloudDma: cloudDmaCheckout,
   skinChanger: skinChangerCheckout,
   hwidSpoofer: hwidSpooferCheckout,
@@ -15,8 +15,8 @@ export const CHECKOUT_URLS = {
 
 /** Checkout paths → external product URLs (Node serve, CF _redirects, Astro middleware). */
 export const CHECKOUT_PATH_REDIRECTS = new Map([
-  ['/go/bodycam', CHECKOUT_URLS.bodycam],
-  ['/go/bodycam/', CHECKOUT_URLS.bodycam],
+  ['/go/wardogs', CHECKOUT_URLS.wardogs],
+  ['/go/wardogs/', CHECKOUT_URLS.wardogs],
   ['/go/cloud-dma', CHECKOUT_URLS.cloudDma],
   ['/go/cloud-dma/', CHECKOUT_URLS.cloudDma],
   ['/go/skin-changer', CHECKOUT_URLS.skinChanger],

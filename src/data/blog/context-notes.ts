@@ -18,7 +18,7 @@ const BY_TAG: Record<string, string[]> = {
   ],
   Updates: [
     'Patch-week scribbles — read the status line before you treat any screenshot as current.',
-    'bodycam team moves fast; dates in here track when we last re-tested, not when the meme started.',
+    'wardogs team moves fast; dates in here track when we last re-tested, not when the meme started.',
   ],
 };
 
@@ -28,13 +28,13 @@ const BY_SLUG: Record<string, string> = {
   'lite-vs-pro':
     'Old tier comparison kept for redirects — use the feature overview and products hub for what ships today.',
   'patch-day':
-    'The checklist lives on my second monitor every time bodycam team drops a patch.',
+    'The checklist lives on my second monitor every time wardogs team drops a patch.',
   skins:
     'Skin preview is client-only — learned that the awkward way streaming to two viewers.',
   hwid:
     'Spoof flow here matches what support made me do on a ticket, not a YouTube montage.',
   esp: 'ESP distances in the screenshots are what I run on community servers, not max-range clutter.',
-  'are-bodycam-cheats-safe':
+  'are-wardogs-cheats-safe':
     'No “safe forever” claim — this is the honest talk we give before checkout, not after a ban.',
 };
 

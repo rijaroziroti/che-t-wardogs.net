@@ -9,7 +9,7 @@ import { execSync } from 'node:child_process';
 
 const root = path.dirname(fileURLToPath(import.meta.url)) + '/..';
 const dist = path.join(root, 'dist');
-const liveUrl = (process.argv[2] ?? 'https://buybodycamcheats.org/').replace(/\/?$/, '/');
+const liveUrl = (process.argv[2] ?? 'https://cheat-wardogs.net/').replace(/\/?$/, '/');
 const docs = path.join(root, 'docs');
 
 const MOBILE_UA =
@@ -17,7 +17,7 @@ const MOBILE_UA =
 
 function analyzeHtml(html) {
   const heroPreload = html.match(
-    /rel="preload" as="image"[^>]+href="([^"]+bodycam-hero[^"]+)"/i,
+    /rel="preload" as="image"[^>]+href="([^"]+wardogs-hero[^"]+)"/i,
   );
   const heroFetch = /fetchpriority="high"/i.test(html);
   const cssPreload = html.match(/rel="preload" href="(\/_astro\/[^"]+\.css)"/);
@@ -168,7 +168,7 @@ if (!live.ok) {
   }
   if (distHome.heroPreloadHref && live.html.heroPreloadHref) {
     report.analysis.push(
-      live.html.heroPreloadHref.includes('bodycam-hero')
+      live.html.heroPreloadHref.includes('wardogs-hero')
         ? 'Hero LCP preload present on live.'
         : 'WARNING: Live operator preload missing or different from dist.',
     );

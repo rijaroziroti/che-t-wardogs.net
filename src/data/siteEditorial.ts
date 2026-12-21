@@ -3,17 +3,17 @@ export const editorialStandardsSection = {
   id: 'editorial-standards',
   heading: 'How we write guides',
   paragraphs: [
-    'Our guides explain the features listed on this site and the setup questions buyers commonly ask. Product availability can change after a Bodycam update, so check the status page and confirm with support before purchase.',
-    'We document what each tier ships, when to pause after bodycam team patches, and where ban or HWID risk is real. We do not claim “undetected forever” or guaranteed unbans.',
+    'Our guides explain the features listed on this site and the setup questions buyers commonly ask. Product availability can change after a Wardogs update, so check the status page and confirm with support before purchase.',
+    'We document what each tier ships, when to pause after wardogs team patches, and where ban or HWID risk is real. We do not claim “undetected forever” or guaranteed unbans.',
     'Screenshots are illustrative. Confirm the current module list, system requirements, and supported game version with support before purchase.',
   ],
 };
 
 export const reviewsPolicySection = {
   id: 'review-policy',
-  heading: 'Buyer reviews policy',
+  heading: 'Review policy',
   paragraphs: [
-    'Reviews on /reviews/ describe buyer experiences. A review labeled “Verified” reflects a site-level check; it is not an independent third-party certification.',
+    'Reviews on /reviews/ describe individual experiences. Product labels identify the related listing; they do not independently verify a purchase.',
     'If you have feedback about setup, downtime, or a purchase, contact support. Reviews are individual experiences and do not guarantee the same result for another buyer.',
     'For product facts and pricing, treat the products hub and FAQ as canonical. Guides link there instead of duplicating checkout copy.',
   ],
@@ -30,7 +30,7 @@ export const contactTrustSection = {
   id: 'contact',
   heading: 'Contact & corrections',
   paragraphs: [
-    'Report a factual error in a guide: open Discord support from /support/ with the article URL and what changed after a bodycam patch.',
+    'Report a factual error in a guide: open Discord support from /support/ with the article URL and what changed after a wardogs patch.',
     'We date “last verified” banners on key guides when loader behavior or tier modules change—not for every typo fix.',
   ],
 };

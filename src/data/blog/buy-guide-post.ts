@@ -2,12 +2,12 @@ import type { BlogPostFull } from './types';
 
 export const buyGuidePost: BlogPostFull = {
   tag: 'Guides',
-  title: 'Is a Bodycam Cheat Subscription Worth It?',
+  title: 'Is a Wardogs Cheat Subscription Worth It?',
   slug: 'buy-guide',
-  seoTitle: 'Is a Bodycam Cheat Subscription Worth It? | Buyer Guide',
-  image: '/images/blog/bodycam-shot-4.webp',
-  imageAlt: 'Bodycam match with player ESP markers on PC',
-  desc: 'When a rolling license on buybodycamcheats.org makes sense, what the portal actually delivers, and how to avoid paying while EAC or the loader is still catching up after a patch.',
+  seoTitle: 'Is a Wardogs Cheat Subscription Worth It? | Buyer Guide',
+  image: '/images/blog/wardogs-shot-4.webp',
+  imageAlt: 'Wardogs match with player ESP markers on PC',
+  desc: 'When a rolling license on cheat-wardogs.net makes sense, what the portal actually delivers, and how to avoid paying while EAC or the loader is still catching up after a patch.',
   date: 'Dec 12, 2026',
   readTime: '6 min read',
   author: 'Editorial team',
@@ -15,7 +15,7 @@ export const buyGuidePost: BlogPostFull = {
   faqs: [
     {
       q: 'Is a subscription better than a one-time key?',
-      a: 'Compare the current license term, update policy, support and price. Ask support to confirm Bodycam compatibility before buying or renewing.',
+      a: 'Compare the current license term, update policy, support and price. Ask support to confirm Wardogs compatibility before buying or renewing.',
     },
     {
       q: 'Do I need every module turned on?',
@@ -23,13 +23,13 @@ export const buyGuidePost: BlogPostFull = {
     },
     {
       q: 'What if a patch breaks the cheat?',
-      a: 'Stop using third-party software until support confirms compatibility with the new Bodycam version. A status label alone does not guarantee safety.',
+      a: 'Stop using third-party software until support confirms compatibility with the new Wardogs version. A status label alone does not guarantee safety.',
     },
   ],
   body: [
     {
       type: 'p',
-      text: 'A Bodycam subscription makes sense only when its current features, license term and support match how often you play. Check the [status page](/status/) and ask support for the latest compatibility verification before buying. If you play rarely, compare the total cost with the time you expect to use it.',
+      text: 'A Wardogs subscription makes sense only when its current features, license term and support match how often you play. Check the [status page](/status/) and ask support for the latest compatibility verification before buying. If you play rarely, compare the total cost with the time you expect to use it.',
     },
     {
       type: 'h2',
@@ -38,7 +38,7 @@ export const buyGuidePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'An external loader that tracks current Bodycam Steam builds, not a frozen menu from last year.',
+        'An external loader that tracks current Wardogs Steam builds, not a frozen menu from last year.',
         'Portal delivery, license on your machine, and cloud presets so reinstalls do not wipe your sliders.',
         'Online, Updating, and Offline labels so you know when not to inject after a patch.',
         'Discord help for portal login, preset tuning, and recovery tools when something breaks.',
@@ -92,8 +92,8 @@ export const buyGuidePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'Ban risk: no vendor sells zero risk. Read [are Bodycam cheats safe?](/blog/are-bodycam-cheats-safe/) first.',
-        'Hardware flags need the [HWID Spoofer](/products/bodycam-cheats/hwid-spoofer/) utility as a separate purchase.',
+        'Ban risk: no vendor sells zero risk. Read [are Wardogs cheats safe?](/blog/are-wardogs-cheats-safe/) first.',
+        'Hardware flags need the [HWID Spoofer](/products/wardogs-cheats/hwid-spoofer/) utility as a separate purchase.',
         'Patch nights: expect downtime while status is Updating; follow the [patch-day checklist](/blog/patch-day/).',
         'Your first week is mostly tuning, not instant wins.',
       ],
@@ -106,7 +106,7 @@ export const buyGuidePost: BlogPostFull = {
       type: 'ul',
       items: [
         'Open [status page](/status/) and Discord #status. confirm availability.',
-        'Read the [products hub](/products/bodycam-cheats/) feature list. Utilities are separate checkouts.',
+        'Read the [products hub](/products/wardogs-cheats/) feature list. Utilities are separate checkouts.',
         'Use Get access on the site, not random DM links.',
         'Portal login, download the current loader, load a calm preset, test on a low-pop server.',
         'Re-download after hotfixes. Do not trust old installer attachments.',
@@ -118,13 +118,13 @@ export const buyGuidePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'A subscription is worth it if you treat it like a service: pay while you play, pause when status is red, and use modules for a clear job (see the map, win bites, recover hardware). It is not worth it if you want a forever-safe silver bullet or you skip update checks after Bodycam patches.',
+      text: 'A subscription is worth it if you treat it like a service: pay while you play, pause when status is red, and use modules for a clear job (see the map, win bites, recover hardware). It is not worth it if you want a forever-safe silver bullet or you skip update checks after Wardogs patches.',
     },
     {
       type: 'cta',
       title: 'Check status, then checkout',
       text: 'Open the products hub when Online. Skip sessions while Updating.',
-      href: '/go/bodycam/',
+      href: '/go/wardogs/',
     },
     {
       type: 'p',

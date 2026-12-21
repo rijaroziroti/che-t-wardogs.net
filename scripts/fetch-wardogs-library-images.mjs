@@ -1,6 +1,6 @@
 /**
- * Fetch bodycam Supabase library images:
- * - Hero masters (homepage carousel): bodycam library — refresh when FORCE_WF_HERO_FETCH=1.
+ * Fetch wardogs Supabase library images:
+ * - Hero masters (homepage carousel): wardogs library — refresh when FORCE_WF_HERO_FETCH=1.
  * - Blog / product galleries: same library — refresh when FORCE_WF_BLOG_FETCH=1.
  */
 import fs from 'node:fs';
@@ -11,55 +11,55 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const blogDir = path.join(root, 'public', 'images', 'blog');
 const widths = [320, 400, 512, 640, 960];
 
-const ISLE_BASE =
-  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/bodycam';
+const WARDOGS_BASE =
+  'https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/wardogs';
 
 const MASTERS = {
   showcase:
-    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794392257086-hgqo80-updated-showcase-bodycam-bodycam-cheat-hack-vlone-undetected-2-27-screenshot.webp`,
+    `${WARDOGS_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794392257086-hgqo80-updated-showcase-wardogs-wardogs-cheat-hack-vlone-undetected-2-27-screenshot.webp`,
   beach:
-    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391484424-tv4zy5-tropical-operator-survival-beach-gameplay.webp`,
+    `${WARDOGS_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391484424-tv4zy5-tropical-operator-survival-beach-gameplay.webp`,
   shoreline:
-    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391470698-bvj1xo-tropical-operator-shoreline-adventure.webp`,
+    `${WARDOGS_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391470698-bvj1xo-tropical-operator-shoreline-adventure.webp`,
   jungleHud:
-    `${ISLE_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391132695-vcbksq-jungle-root-hunter-hud.webp`,
-  isle3: `${ISLE_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793458663436-u7jj0r-isle3.webp`,
+    `${WARDOGS_BASE}/0e78c912-900f-4849-91c9-74888510b61b/1794391132695-vcbksq-jungle-root-hunter-hud.webp`,
+  wardogs3: `${WARDOGS_BASE}/ad4c79ec-795c-4c4f-b7f2-4126c15eb0d4/1793458663436-u7jj0r-wardogs3.webp`,
 };
 
 /** Homepage hero carousel */
 const HERO_FETCH = [
   {
-    id: 'bodycam-hero-1',
+    id: 'wardogs-hero-1',
     url: MASTERS.showcase,
-    alt: 'bodycam bodycam cheat showcase with ESP overlay and HUD on PC',
+    alt: 'wardogs wardogs cheat showcase with ESP overlay and HUD on PC',
     caption: 'Loader view',
-    captionDesc: 'ESP and menu layers over live bodycam gameplay',
+    captionDesc: 'ESP and menu layers over live wardogs gameplay',
   },
   {
-    id: 'bodycam-hero-2',
+    id: 'wardogs-hero-2',
     url: MASTERS.beach,
-    alt: 'Tropical operator survival beach gameplay on bodycam',
+    alt: 'Tropical operator survival beach gameplay on wardogs',
     caption: 'Shoreline grow',
     captionDesc: 'Read the beach before you commit to a hunt',
   },
   {
-    id: 'bodycam-hero-3',
+    id: 'wardogs-hero-3',
     url: MASTERS.shoreline,
-    alt: 'Tropical operator shoreline adventure on bodycam bodycam',
+    alt: 'Tropical operator shoreline adventure on wardogs wardogs',
     caption: 'Coast rotation',
     captionDesc: 'Spot subs and ambush lanes along the water',
   },
   {
-    id: 'bodycam-hero-4',
+    id: 'wardogs-hero-4',
     url: MASTERS.jungleHud,
-    alt: 'bodycam jungle hunt with urban tactical HUD and overlay markers',
+    alt: 'wardogs jungle hunt with urban tactical HUD and overlay markers',
     caption: 'Jungle reads',
     captionDesc: 'HUD cues when roots and cover get dense',
   },
   {
-    id: 'bodycam-hero-5',
-    url: MASTERS.isle3,
-    alt: 'bodycam gameplay screenshot with cheat overlay on PC',
+    id: 'wardogs-hero-5',
+    url: MASTERS.wardogs3,
+    alt: 'wardogs gameplay screenshot with cheat overlay on PC',
     caption: 'Field ESP',
     captionDesc: 'Player and threat markers in open terrain',
   },
@@ -67,33 +67,33 @@ const HERO_FETCH = [
 
 /** Blogs, product slides — reuse hero masters */
 const BLOG_FETCH = [
-  { id: 'bodycam-shot-1', url: MASTERS.showcase, alt: HERO_FETCH[0].alt },
-  { id: 'bodycam-shot-2', url: MASTERS.beach, alt: HERO_FETCH[1].alt },
-  { id: 'bodycam-shot-3', url: MASTERS.shoreline, alt: HERO_FETCH[2].alt },
-  { id: 'bodycam-shot-4', url: MASTERS.jungleHud, alt: HERO_FETCH[3].alt },
-  { id: 'bodycam-shot-5', url: MASTERS.isle3, alt: HERO_FETCH[4].alt },
-  { id: 'bodycam-shot-6', url: MASTERS.showcase, alt: HERO_FETCH[0].alt },
-  { id: 'bodycam-shot-7', url: MASTERS.jungleHud, alt: HERO_FETCH[3].alt },
+  { id: 'wardogs-shot-1', url: MASTERS.showcase, alt: HERO_FETCH[0].alt },
+  { id: 'wardogs-shot-2', url: MASTERS.beach, alt: HERO_FETCH[1].alt },
+  { id: 'wardogs-shot-3', url: MASTERS.shoreline, alt: HERO_FETCH[2].alt },
+  { id: 'wardogs-shot-4', url: MASTERS.jungleHud, alt: HERO_FETCH[3].alt },
+  { id: 'wardogs-shot-5', url: MASTERS.wardogs3, alt: HERO_FETCH[4].alt },
+  { id: 'wardogs-shot-6', url: MASTERS.showcase, alt: HERO_FETCH[0].alt },
+  { id: 'wardogs-shot-7', url: MASTERS.jungleHud, alt: HERO_FETCH[3].alt },
 ];
 
-const RAID_BASE = `${ISLE_BASE}/225f6a30-6122-4c29-9cf0-e9e2b7459c9b`;
+const RAID_BASE = `${WARDOGS_BASE}/225f6a30-6122-4c29-9cf0-e9e2b7459c9b`;
 
 /** Products hub in-raid flip cards */
 const GALLERY_FETCH = [
   {
-    id: 'bodycam-gallery-1',
-    url: `${RAID_BASE}/1796679628275-7k20v8-isle1.webp`,
-    alt: 'bodycam in-raid screenshot with cheat overlay isle1',
+    id: 'wardogs-gallery-1',
+    url: `${RAID_BASE}/1796679628275-7k20v8-wardogs1.webp`,
+    alt: 'wardogs in-raid screenshot with cheat overlay wardogs1',
   },
   {
-    id: 'bodycam-gallery-2',
-    url: `${RAID_BASE}/1796679645625-r9fgt2-isle2.webp`,
-    alt: 'bodycam in-raid gameplay with ESP markers isle2',
+    id: 'wardogs-gallery-2',
+    url: `${RAID_BASE}/1796679645625-r9fgt2-wardogs2.webp`,
+    alt: 'wardogs in-raid gameplay with ESP markers wardogs2',
   },
   {
-    id: 'bodycam-gallery-3',
-    url: `${RAID_BASE}/1796679664412-j77b1q-isle3.webp`,
-    alt: 'bodycam in-raid combat with overlay HUD isle3',
+    id: 'wardogs-gallery-3',
+    url: `${RAID_BASE}/1796679664412-j77b1q-wardogs3.webp`,
+    alt: 'wardogs in-raid combat with overlay HUD wardogs3',
   },
 ];
 
@@ -183,7 +183,7 @@ let pruned = 0;
 for (const name of fs.readdirSync(blogDir)) {
   if (!/\.webp$/i.test(name)) continue;
   if (keep.has(name)) continue;
-  if (!name.startsWith('bodycam-')) continue;
+  if (!name.startsWith('wardogs-')) continue;
   fs.unlinkSync(path.join(blogDir, name));
   pruned++;
 }

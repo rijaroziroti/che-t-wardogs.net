@@ -11,7 +11,7 @@ const targets = ['posts.ts', 'keyword-posts.ts', 'feature-guide-posts.ts'];
 const REPLACEMENTS = [
   ['not single-player trainer codes A private', 'not single-player trainer codes. A private'],
   ['enemy soldier markers bite assist', 'enemy markers, bite assist'],
-  ['bodycam Spawn room at Arcade with squad', 'bodycam squad spawn with overlay markers'],
+  ['wardogs Spawn room at Arcade with squad', 'wardogs squad spawn with overlay markers'],
   ['in your favor That is', 'in your favor. That is'],
   ['honest answer But the', 'honest answer. But the'],
   ['bite assist It plots', 'bite assist. It plots'],

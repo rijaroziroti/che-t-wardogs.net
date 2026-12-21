@@ -7,7 +7,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  bodycam: 'bodycam',
+  wardogs: 'wardogs',
   cloudDma: 'cloud-dma',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
@@ -23,32 +23,32 @@ function resolveCheckoutProduct(product: CheckoutProduct | string): CheckoutProd
   if (Object.prototype.hasOwnProperty.call(CHECKOUT_SLUG_TO_PRODUCT, product)) {
     return CHECKOUT_SLUG_TO_PRODUCT[product];
   }
-  return 'bodycam';
+  return 'wardogs';
 }
 
 /** Direct Zadeyo URL for Get access / Buy buttons. */
-export function checkoutPath(product: CheckoutProduct | string = 'bodycam'): string {
+export function checkoutPath(product: CheckoutProduct | string = 'wardogs'): string {
   return CHECKOUT[resolveCheckoutProduct(product)];
 }
 
 /** On-site /go/* hop (middleware redirect only — not used on buy CTAs). */
-export function checkoutHopPath(product: CheckoutProduct | string = 'bodycam'): string {
+export function checkoutHopPath(product: CheckoutProduct | string = 'wardogs'): string {
   const slug = CHECKOUT_SLUGS[resolveCheckoutProduct(product)];
   return `/go/${slug}/`;
 }
 
 /** Alias — same as checkoutHopPath. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'bodycam'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'wardogs'): string {
   return checkoutHopPath(product);
 }
 
 /** External affiliate URL (302 target for /go/*). */
-export function checkoutExternalUrl(product: CheckoutProduct = 'bodycam'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'wardogs'): string {
   return CHECKOUT[product];
 }
 
-/** default bodycam tier checkout (Zadeyo). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('bodycam');
+/** default wardogs tier checkout (Zadeyo). */
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('wardogs');
 
 /** Map internal product slugs to the primary Novaxware checkout (all buy CTAs). */
 export function checkoutForSlug(_slug: string): string {
@@ -56,7 +56,7 @@ export function checkoutForSlug(_slug: string): string {
   if (_slug === 'cloud-dma') return checkoutPath('cloudDma');
   if (_slug === 'unlock-all' || _slug === 'skin-changer') return checkoutPath('skinChanger');
   if (_slug === 'hwid-spoofer') return checkoutPath('hwidSpoofer');
-  return checkoutPath('bodycam');
+  return checkoutPath('wardogs');
 }
 
 /** Resolve blog CTA or legacy href values to on-site /go/* hops (never expose affiliate host in HTML). */
@@ -67,7 +67,7 @@ export function resolveCheckoutHref(href: string): string {
     const slug = goMatch[1];
     const product = CHECKOUT_SLUG_TO_PRODUCT[slug];
     if (product) return checkoutPath(product);
-    if (slug === 'bodycam') return checkoutPath('bodycam');
+    if (slug === 'wardogs') return checkoutPath('wardogs');
   }
 
   if (!href.startsWith('http')) {
@@ -93,13 +93,13 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('bodycam-novaxware') ||
-    href.includes('%2Fproducts%2Fbodycam-novaxware') ||
-    href.includes('bodycam-cheats') ||
-    href.includes('%2Fproducts%2Fbodycam') ||
-    href.includes('/products/bodycam')
+    href.includes('wardogs-novaxware') ||
+    href.includes('%2Fproducts%2Fwardogs-novaxware') ||
+    href.includes('wardogs-cheats') ||
+    href.includes('%2Fproducts%2Fwardogs') ||
+    href.includes('/products/wardogs')
   ) {
-    return checkoutPath('bodycam');
+    return checkoutPath('wardogs');
   }
 
   return href;

@@ -14,7 +14,6 @@ function mastersToOptimize(relativeDir) {
     .readdirSync(dir)
     .filter((file) => {
       if (!/\.(png|webp)$/i.test(file)) return false;
-      if (/^bf6-/.test(file)) return false;
       if (WIDTH_SUFFIX.test(file)) return false;
       return true;
     });
@@ -28,7 +27,7 @@ for (const dir of dirs) {
 }
 
 if (queue.length === 0) {
-  console.log('Image optimization: no masters need resizing (WF set is pre-sized); skipping sharp.');
+  console.log('Image optimization: no masters need resizing; skipping sharp.');
   process.exit(0);
 }
 

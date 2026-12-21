@@ -11,7 +11,7 @@ Zip **source only**—do not include:
 Verify before upload:
 
 ```powershell
-cd "c:\Users\Admin\Downloads\buym-rathoncheats.com-main"
+cd "c:\Users\Admin\Downloads\che-t-wardogs.net-main\source"
 npm run submission:check
 ```
 
@@ -24,6 +24,6 @@ npm run dev   # http://localhost:4321/
 ```
 
 Default affiliate checkout (Lite / Pro / general “Get access”):  
-`https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fbf6&sf=zadeyo`
+`https://zadeyo.com/go/RIJA?to=%2Fproducts%2Fwardogs&sf=zadeyo`
 
-HWID Spoofer, UGC, and Skin Changer use separate Zadeyo URLs in `src/config/checkout-redirects.mjs`.
+All buy and access paths currently resolve to the Wardogs Zadeyo destination configured in `src/config/checkout-redirects.mjs`.

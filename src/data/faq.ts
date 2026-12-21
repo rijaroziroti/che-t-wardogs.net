@@ -31,8 +31,8 @@ function link(text: string, href: string): string {
 }
 /** Plain tier names, avoid repeating the same anchor text across many FAQ answers. */ const lite = "Lite";
 const pro = "Pro";
-const productsHub = link("bodycam cheat products hub", ROUTES.products);
-const productsHubAlt = link("main bodycam products catalog", ROUTES.products);
+const productsHub = link("wardogs cheat products hub", ROUTES.products);
+const productsHubAlt = link("main wardogs products catalog", ROUTES.products);
 const productsHubGuides = link(
   "tier pages on the products hub",
   ROUTES.products,
@@ -45,25 +45,25 @@ const hwidAlt = link(
 const ugc = link("UGC appeal workspace", productPath("ugc"));
 const ugcAlt = link("UGC ban-appeal tool page", productPath("ugc"));
 const ugcInit = link("UGC recovery options", productPath("ugc"));
-const skin = link("bodycam skin changer", "/go/skin-changer/");
+const skin = link("wardogs skin changer", "/go/skin-changer/");
 const skinAlt = link("Pro tier (combat modules)", productPath("pro"));
 const faqPage = link("pre-purchase FAQ hub", ROUTES.faq);
 const faqPageAlt = link("complete buying FAQ index", ROUTES.faq);
-const blog = link("bodycam buy guides archive", ROUTES.blog);
+const blog = link("wardogs buy guides archive", ROUTES.blog);
 const litePage = link("Lite ESP and map overlay tier page", ROUTES.productsLite);
 const proPage = link("Pro combat assist tier page", ROUTES.productsPro);
 const guideFeatures = link(
-  "bodycam cheats features guide",
+  "wardogs cheats features guide",
   blogPostPath("features"),
 );
 const guideLiteVsPro = link("Lite vs Pro guide", blogPostPath("lite-vs-pro"));
 const guideEsp = link("ESP and map overlay setup guide", blogPostPath("esp"));
 const guidePatch = link(
-  "bodycam patch day checklist",
+  "wardogs patch day checklist",
   blogPostPath("patch-day"),
 );
 const guideBuy = link(
-  "is a bodycam cheat subscription worth it",
+  "is a wardogs cheat subscription worth it",
   blogPostPath("buy-guide"),
 );
 const guideExternal = link("external cheat guide", blogPostPath("external"));
@@ -89,9 +89,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "status",
     topic: "setup",
     icon: "faqStatus",
-    q: "Where do I check if bodycam cheats are online?",
+    q: "Where do I check if wardogs cheats are online?",
     a: a(
-      "The status line is on buybodycamcheats.org and in the Discord #status channel. Always check it after a bodycam update, a major patch, or a anti-cheat update.",
+      "The status line is on cheat-wardogs.net and in the Discord #status channel. Always check it after a wardogs update, a major patch, or a anti-cheat update.",
     ),
   },
   {
@@ -100,16 +100,16 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqAfterBuy",
     q: "What happens after I buy?",
     a: a(
-      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching bodycam, and start the loader before the game so anti-cheat sees a clean launch order.",
+      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching wardogs, and start the loader before the game so anti-cheat sees a clean launch order.",
     ),
   },
   {
     id: "ban-risk",
     topic: "safety",
     icon: "faqBanRisk",
-    q: "Can I get banned using bodycam cheats?",
+    q: "Can I get banned using wardogs cheats?",
     a: a(
-      "Yes, any third-party software carries risk. anti-cheat, server-side checks and admin reports all evolve, and bodycam bans can follow your Windows PC account and hardware. Read the current status and accept the risk before use.",
+      "Yes, any third-party software carries risk. anti-cheat, server-side checks and admin reports all evolve, and wardogs bans can follow your Windows PC account and hardware. Read the current status and accept the risk before use.",
     ),
   },
   {
@@ -118,7 +118,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqPlatforms",
     q: "Which platforms are supported?",
     a: a(
-      "bodycam on Windows PC for PC, Windows 10/11 64-bit only. bodycam console editions, macOS and Linux are not supported.",
+      "wardogs on Windows PC for PC, Windows 10/11 64-bit only. wardogs console editions, macOS and Linux are not supported.",
     ),
   },
   {
@@ -135,13 +135,13 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "products",
     icon: "faqProductsPage",
     q: "Where are products and utilities listed?",
-    a: `${productsHub} lists ${link("bodycam Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
+    a: `${productsHub} lists ${link("wardogs Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
   },
   {
     id: "what-is-esp",
     topic: "esp",
     icon: "faqWhatIsEsp",
-    q: "What is bodycam ESP and what does it show?",
+    q: "What is wardogs ESP and what does it show?",
     a: `Player ESP draws boxes, names, stamina, distance and role outlines through walls and cover. It also marks opponents, objectives, cover angles, ziplines, bots and enemies, and off-angle lurkers. ${lite} covers the full awareness overlay. ${pro} and ${pro} add aim assist on top. Setup details are in the ${guideEsp}. Browse the ${litePage} for module lists.`,
     scopes: ["lite", "pro"],
   },
@@ -180,7 +180,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "no-shot timing",
     topic: "scripts",
     icon: "faqWhichTierScripts",
-    q: "How does shot timing assist work in bodycam?",
+    q: "How does shot timing assist work in wardogs?",
     a: `Availability and behavior depend on the current Pro build. Ask support whether shot-timing controls are included, then test one setting at a time in a low-pressure session. No setting removes account risk.`,
     scopes: ["pro"],
   },
@@ -210,9 +210,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "undetected",
     topic: "safety",
     icon: "faqUndetected",
-    q: "Are bodycam cheats guaranteed?",
+    q: "Are wardogs cheats guaranteed?",
     a: a(
-      "No. A compatibility or availability label is not a detection guarantee. Ask support for the latest verification after each Bodycam update and understand the account risk before use.",
+      "No. A compatibility or availability label is not a detection guarantee. Ask support for the latest verification after each Wardogs update and understand the account risk before use.",
     ),
   },
   {
@@ -237,7 +237,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "safety",
     icon: "faqHwidWhen",
     q: "Do I need a new account and a spoofer after an game ban?",
-    a: `Usually both: a new Windows PC account with bodycam, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
+    a: `Usually both: a new Windows PC account with wardogs, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
   },
   {
     id: "ugc-what",
@@ -259,15 +259,15 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "external-loader",
     topic: "products",
     icon: "faqExternalLoader",
-    q: "Is the loader injected into the bodycam install?",
-    a: `bodycam Cheats runs external with cloud config sync, no files are written into the bodycam install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
+    q: "Is the loader injected into the wardogs install?",
+    a: `wardogs Cheats runs external with cloud config sync, no files are written into the wardogs install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
   },
   {
     id: "blog-vs-cheats",
     topic: "blog",
     icon: "faqBlogVsCheats",
-    q: "Are practice-mode commands the same as bodycam cheats?",
-    a: `No. Built-in practice/admin commands only work where you have host rights. Paid bodycam cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
+    q: "Are practice-mode commands the same as wardogs cheats?",
+    a: `No. Built-in practice/admin commands only work where you have host rights. Paid wardogs cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
   },
   {
     id: "blog-setup",
@@ -303,9 +303,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "anti-cheat-update",
     topic: "safety",
     icon: "faqEacUpdate",
-    q: "What should I do after a anti-cheat or bodycam update?",
+    q: "What should I do after a anti-cheat or wardogs update?",
     a: a(
-      "Pause third-party software and ask support to confirm compatibility with the new Bodycam version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
+      "Pause third-party software and ask support to confirm compatibility with the new Wardogs version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
     ),
   },
   {
@@ -313,7 +313,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "setup",
     icon: "faqEacUpdate",
     q: "anti-cheat says it failed to initialize, is that a ban?",
-    a: `Not necessarily. Verify Bodycam files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
+    a: `Not necessarily. Verify Wardogs files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
   },
   {
     id: "discord-help",
@@ -321,7 +321,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqDiscordHelp",
     q: "How do I get install help?",
     a: a(
-      "Open Discord after purchase with your order email, Windows version and bodycam client build. Staff walk through loader setup live.",
+      "Open Discord after purchase with your order email, Windows version and wardogs client build. Staff walk through loader setup live.",
     ),
   },
   {
@@ -329,7 +329,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "plans",
     icon: "faqServerModes",
     q: "Do tiers work on matches, official servers and community servers?",
-    a: `Mode compatibility can change. Ask support which Bodycam modes and features are currently tested for ${lite} and ${pro} before buying.`,
+    a: `Mode compatibility can change. Ask support which Wardogs modes and features are currently tested for ${lite} and ${pro} before buying.`,
   },
   {
     id: "zoom-hack",
@@ -359,9 +359,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "private-cheats",
     topic: "safety",
     icon: "faqPrivateCheats",
-    q: "What are private bodycam cheats?",
+    q: "What are private wardogs cheats?",
     a: a(
-      "Private means per-user keys and maintained builds, not public zip packs. bodycam Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
+      "Private means per-user keys and maintained builds, not public zip packs. wardogs Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
     ),
   },
   {
@@ -389,10 +389,10 @@ export function getAllFaqs(): SiteFaqItem[] {
 }
 /** Shared FAQ block copy + filters (home, /faq/, products, blog). */ export const SITE_FAQ_SECTION_COPY =
   {
-    eyebrow: "bodycam topics",
-    title: "Browse bodycam cheat answers by category",
+    eyebrow: "wardogs topics",
+    title: "Browse wardogs cheat answers by category",
     subtitle:
-      "Filter bodycam plans, ESP, combat assist, products, setup and buy-guide answers.",
+      "Filter wardogs plans, ESP, combat assist, products, setup and buy-guide answers.",
   } as const;
 export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = [
   "all",
@@ -453,7 +453,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStart",
       q: "Should I use practice-mode commands in live Community servers or Competitive?",
       a: a(
-        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate bodycam cheats from buybodycamcheats.org tiers, and carries ban risk.",
+        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate wardogs cheats from cheat-wardogs.net tiers, and carries ban risk.",
       ),
     },
     {
@@ -469,7 +469,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStatus",
       q: "Is this guide still valid after a patch?",
       a: a(
-        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each bodycam update or major patch.",
+        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each wardogs update or major patch.",
       ),
     },
   ],
@@ -507,7 +507,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-updates-anti-cheat",
       topic: "blog",
       icon: "faqBlogSecVac",
-      q: "How fast do builds update after a bodycam patch?",
+      q: "How fast do builds update after a wardogs patch?",
       a: `Update timing varies. Ask support for the latest compatibility check before launching a third-party tool, and see ${guidePatch}.`,
     },
   ],
@@ -557,7 +557,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     icon: "faqBlogDefault3",
     q: "Will settings in this article work next patch?",
     a: a(
-      "Check status after bodycam update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
+      "Check status after wardogs update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
     ),
   },
 ];

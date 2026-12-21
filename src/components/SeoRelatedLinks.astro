@@ -19,23 +19,23 @@ const defaultLinks: LinkItem[] = [
   { href: ROUTES.products, label: 'Open products hub for all tiers' },
   { href: '/blog/buy-guide/', label: 'Cheat subscription worth it?' },
   { href: '/blog/lite-vs-pro/', label: 'Compare Lite vs Pro tiers' },
-  { href: '/blog/patch-day/', label: 'bodycam patch-day checklist' },
+  { href: '/blog/patch-day/', label: 'wardogs patch-day checklist' },
   { href: '/blog/external/', label: 'External loader & cloud DMA' },
   { href: '/blog/map-overlay/', label: '2D radar & map overlay hack' },
   { href: '/blog/recoil/', label: 'No strike timing & strike timing control guide' },
-  { href: '/products/bodycam-cheats/pro/', label: 'Open Pro aim assist tier' },
-  { href: '/products/bodycam-cheats/unlock-all/', label: 'bodycam skin changer product page' },
-  { href: '/products/bodycam-cheats/utilities/', label: 'HWID UGC unlock utility table' },
+  { href: '/products/wardogs-cheats/pro/', label: 'Open Pro aim assist tier' },
+  { href: '/products/wardogs-cheats/unlock-all/', label: 'wardogs skin changer product page' },
+  { href: '/products/wardogs-cheats/utilities/', label: 'HWID UGC unlock utility table' },
   { href: ROUTES.blog, label: 'Read checkout and tier guides' },
   { href: ROUTES.faq, label: 'Open buying FAQ answers' },
   { href: ROUTES.reviews, label: 'See product review scores' },
-  { href: '/about/', label: 'About the bodycam Cheats store' },
+  { href: '/about/', label: 'About the wardogs Cheats store' },
   { href: '/support/', label: 'Open Discord support tickets' },
   { href: '/privacy/', label: 'Read the privacy policy' },
 ];
 
-const { title = 'Shop bodycam cheats & guides', links = defaultLinks } = Astro.props;
-const checkout = checkoutPath('bodycam');
+const { title = 'Shop wardogs cheats & guides', links = defaultLinks } = Astro.props;
+const checkout = checkoutPath('wardogs');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

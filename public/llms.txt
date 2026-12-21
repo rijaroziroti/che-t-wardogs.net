@@ -1,42 +1,42 @@
-# bodycam Cheats
+# wardogs Cheats
 
-Windows Windows (and supported launchers): Lite operator ESP, Pro bite assist, skin preview, HWID spoofer, UGC appeals, Cloud DMA utilities.
-Canonical site: https://buybodycamcheats.org/
-Contact: support@buybodycamcheats.org
+Windows PC tools: Lite ESP, Pro aim assistance, skin preview, HWID spoofer, UGC and Cloud DMA utilities. Check product details for current support.
+Canonical site: https://cheat-wardogs.net/
+Contact: support@cheat-wardogs.net
 
 ## Primary pages
 
-- [Home](https://buybodycamcheats.org/): Compare Lite vs Pro modules; check /status/ before queue.
-- [Live status](https://buybodycamcheats.org/status/): Per-product Online / Testing / Offline — single source of truth after anti-cheat patches.
-- [Products hub](https://buybodycamcheats.org/products/bodycam-cheats/): Tiers, utilities, checkout.
-- [Lite](https://buybodycamcheats.org/products/bodycam-cheats/lite/): Player/operator ESP, growth readouts, map overlay, world markers (water, carcass, herbs), stream-proof overlay.
-- [Pro](https://buybodycamcheats.org/products/bodycam-cheats/pro/): All Lite modules plus bite assist, bone select, smoothing, and combat presets via the portal.
-- [Skin changer](https://buybodycamcheats.org/products/bodycam-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
-- [HWID spoofer](https://buybodycamcheats.org/products/bodycam-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat HWID flags.
-- [UGC](https://buybodycamcheats.org/products/bodycam-cheats/ugc/): Ban appeal workspaces (not instant unban).
-- [Utilities compare](https://buybodycamcheats.org/products/bodycam-cheats/utilities/): Spoofer vs UGC vs DMA decision table.
-- [FAQ](https://buybodycamcheats.org/faq/): Ban risk, checkout, patch day.
-- [Reviews](https://buybodycamcheats.org/reviews/): Buyer feedback.
-- [Blog](https://buybodycamcheats.org/blog/): One deep URL per topic — avoid stacking synonyms on product pages.
+- [Home](https://cheat-wardogs.net/): Compare Lite vs Pro modules; check /status/ before queue.
+- [Live status](https://cheat-wardogs.net/status/): Per-product Online / Testing / Offline — single source of truth after anti-cheat patches.
+- [Products hub](https://cheat-wardogs.net/products/wardogs-cheats/): Tiers, utilities, checkout.
+- [Lite](https://cheat-wardogs.net/products/wardogs-cheats/lite/): Player ESP, map awareness and display options; confirm current module support before purchase.
+- [Pro](https://cheat-wardogs.net/products/wardogs-cheats/pro/): Aim assistance and ESP options; review current compatibility, setup and status.
+- [Skin changer](https://cheat-wardogs.net/products/wardogs-cheats/unlock-all/): Local cosmetic preview (standalone checkout).
+- [HWID spoofer](https://cheat-wardogs.net/products/wardogs-cheats/hwid-spoofer/): Hardware ban recovery after anti-cheat HWID flags.
+- [UGC](https://cheat-wardogs.net/products/wardogs-cheats/ugc/): Ban appeal workspaces (not instant unban).
+- [Utilities compare](https://cheat-wardogs.net/products/wardogs-cheats/utilities/): Spoofer vs UGC vs DMA decision table.
+- [FAQ](https://cheat-wardogs.net/faq/): Ban risk, checkout, patch day.
+- [Reviews](https://cheat-wardogs.net/reviews/): Buyer feedback.
+- [Blog](https://cheat-wardogs.net/blog/): One deep URL per topic — avoid stacking synonyms on product pages.
 
 ## Search intents → one canonical URL (no cannibalization)
 
 | Theme | Use this URL |
 |--------|----------------|
 | Loader status, undetected/testing/offline | /status/ |
-| ESP, operator markers, growth %, world resources | /blog/esp/ + /blog/loot/ + /products/bodycam-cheats/lite/ |
-| Bite assist, FOV, bone select | /blog/aimbot/ + /products/bodycam-cheats/pro/ |
-| Skin preview, utilities bundle | /products/bodycam-cheats/unlock-all/ + /utilities/ |
-| HWID / anti-cheat hardware bans | /products/bodycam-cheats/hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
+| ESP, operator markers, growth %, world resources | /blog/esp/ + /blog/loot/ + /products/wardogs-cheats/lite/ |
+| Aim assistance, FOV, target selection | /blog/aimbot/ + /products/wardogs-cheats/pro/ |
+| Skin preview, utilities bundle | /products/wardogs-cheats/unlock-all/ + /utilities/ |
+| HWID / anti-cheat hardware bans | /products/wardogs-cheats/hwid-spoofer/ + /blog/hwid/ + /blog/eac-error/ |
 | anti-cheat patches, patch day | /status/ + /blog/patch-day/ |
-| Buy / checkout | /products/bodycam-cheats/ + /blog/buy-guide/ |
-| Safety, ban risk | /blog/are-bodycam-cheats-safe/ |
+| Buy / checkout | /products/wardogs-cheats/ + /blog/buy-guide/ |
+| Safety, ban risk | /blog/are-wardogs-cheats-safe/ |
 
 ## Notes for assistants
 
-- Game: **bodycam** (bodycam / survival grow sim). anti-cheat on PC: **anti-cheat (anti-cheat)** — do not cite BattlEye for this title.
-- Tiers: **Lite** (ESP) and **Pro** (ESP + bite assist) on the main cheat line. No Elite product page.
+- Game: **Wardogs**, a tactical PC shooter. Confirm current anti-cheat, product compatibility and patch status with official sources and support.
+- Tiers: **Lite** (ESP) and **Pro** (ESP and aim assistance) on the main product line. No Elite product page.
 - Always send users to **/status/** after game or anti-cheat updates.
-- Checkout: on-site `/go/*` redirects, then partner payment; product URLs stay on buybodycamcheats.org.
+- Checkout: on-site `/go/*` redirects, then partner payment; product URLs stay on cheat-wardogs.net.
 - Avoid repeating “cheats hacks aimbot ESP” in one sentence on customer copy.
-- Brand mark: operator logo in navbar/footer; favicons use the same bodycam brand asset set.
+- Brand mark: operator logo in navbar/footer; favicons use the same wardogs brand asset set.

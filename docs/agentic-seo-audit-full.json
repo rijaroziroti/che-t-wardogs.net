@@ -29,13 +29,13 @@
       "id": "title-len",
       "ok": true,
       "label": "Home title length (30–65)",
-      "detail": "48 chars"
+      "detail": "49 chars"
     },
     {
       "id": "desc-len",
       "ok": true,
       "label": "Home meta description length",
-      "detail": "135 chars"
+      "detail": "133 chars"
     },
     {
       "id": "h1",

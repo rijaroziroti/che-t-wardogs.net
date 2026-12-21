@@ -15,8 +15,8 @@ function walk(dir) {
 walk(dist);
 const patterns = {
   gameMismatchTerms: /\b(?:survival|grow|nest|farm helpers|loot aim|world ESP|Jensen|apex predator|wanted level|King Row)\b/gi,
-  legacyGameMechanic: /\b(?:the isle|evrima|battlefield 6|bf6|marathon|dinosaur|dino|herbivore|carnivore|grow sim|growth percentage|carcass|herbs|tanks, dps|gaijin)\b/gi,
-  otherGame: /\b(?:the isle|evrima|battlefield 6|bf6|marathon|dinosaur|dino|herbivore|carnivore|grow sim|growth percentage|carcass|herbs|bite assist|tanks, dps|gaijin)\b/gi,
+  legacyGameMechanic: /\b(?:evrima|bf6|dinosaur|dino|herbivore|carnivore|grow sim|growth percentage|carcass|herbs|tanks, dps|gaijin)\b/gi,
+  otherGame: /\b(?:evrima|bf6|dinosaur|dino|herbivore|carnivore|grow sim|growth percentage|carcass|herbs|bite assist|tanks, dps|gaijin)\b/gi,
   questionableGameClaim: /\b(?:easy anti-cheat|EAC|epic or official launcher|growth readouts|world markers|bone select)\b/gi,
   unsupportedAssurance: /\b(?:undetected|unban|safe from detection|24\/7 support|instant delivery|100% safe)\b/gi,
 };

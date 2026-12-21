@@ -18,20 +18,20 @@ function fromMedia(asset: MediaAsset): GameplayImage {
   };
 }
 
-/** Product galleries — Supabase bodycam shots (homepage carousel uses heroMediaLibrary). */
+/** Product galleries — Supabase wardogs shots (homepage carousel uses heroMediaLibrary). */
 export const gameplayImages = {
-  espMapOverlay: fromMedia(blogMediaById('bodycam-shot-5')),
-  vehicleEsp: fromMedia(blogMediaById('bodycam-shot-4')),
-  combatOverlay: fromMedia(blogMediaById('bodycam-shot-2')),
-  aimbotFov: fromMedia(blogMediaById('bodycam-shot-6')),
-  airEsp: fromMedia(blogMediaById('bodycam-shot-1')),
-  groundEsp: fromMedia(blogMediaById('bodycam-shot-3')),
-  mapOverlayIcon: fromMedia(blogMediaById('bodycam-shot-7')),
-  hackResults: fromMedia(blogMediaById('bodycam-shot-2')),
-  menuVisuals: fromMedia(blogMediaById('bodycam-shot-3')),
-  menuWorld: fromMedia(blogMediaById('bodycam-shot-5')),
-  menuAimbot: fromMedia(blogMediaById('bodycam-shot-6')),
-  menuMisc: fromMedia(blogMediaById('bodycam-shot-1')),
+  espMapOverlay: fromMedia(blogMediaById('wardogs-shot-5')),
+  vehicleEsp: fromMedia(blogMediaById('wardogs-shot-4')),
+  combatOverlay: fromMedia(blogMediaById('wardogs-shot-2')),
+  aimbotFov: fromMedia(blogMediaById('wardogs-shot-6')),
+  airEsp: fromMedia(blogMediaById('wardogs-shot-1')),
+  groundEsp: fromMedia(blogMediaById('wardogs-shot-3')),
+  mapOverlayIcon: fromMedia(blogMediaById('wardogs-shot-7')),
+  hackResults: fromMedia(blogMediaById('wardogs-shot-2')),
+  menuVisuals: fromMedia(blogMediaById('wardogs-shot-3')),
+  menuWorld: fromMedia(blogMediaById('wardogs-shot-5')),
+  menuAimbot: fromMedia(blogMediaById('wardogs-shot-6')),
+  menuMisc: fromMedia(blogMediaById('wardogs-shot-1')),
 } as const satisfies Record<string, GameplayImage>;
 
 export type GameplayImageId = keyof typeof gameplayImages;

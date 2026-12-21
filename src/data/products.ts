@@ -61,22 +61,22 @@ export interface ProductPage {
     "hwid",
     "eac-error",
     "patch-day",
-    "bodycam-anti-cheat-undetected",
+    "wardogs-anti-cheat-undetected",
   ],
   ugc: ["eac-error", "hwid", "buy-guide"],
   "unlock-all": ["skins", "features", "stream-proof"],
 };
-const productBase = "/products/bodycam-cheats/";
+const productBase = "/products/wardogs-cheats/";
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "01",
     title: "Review current status",
-    desc: "Check the status line on buybodycamcheats.org and Discord #status before purchase, especially after a Bodycam patch or client update.",
+    desc: "Check the status line on cheat-wardogs.net and Discord #status before purchase, especially after a Wardogs patch or client update.",
   },
   {
     num: "02",
     title: "Choose your access tier",
-    desc: "Select Lite or Pro Bodycam cheats, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
+    desc: "Select Lite or Pro Wardogs cheats, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
   },
   {
     num: "03",
@@ -86,22 +86,22 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "04",
     title: "Follow guided setup",
-    desc: "Follow the setup guide supplied with your order. Confirm compatibility with support after each Bodycam update before using third-party software.",
+    desc: "Follow the setup guide supplied with your order. Confirm compatibility with support after each Wardogs update before using third-party software.",
   },
 ];
 function acquisitionFor(productName: string): ProductAcquisition {
   return { title: `How to get ${productName}`, steps: defaultAcquisitionSteps };
 }
 const sharedGoodToKnow =
-  "Bodycam and Easy Anti-Cheat can change after updates. Ask support to confirm current module availability and Windows compatibility before purchase or use.";
+  "Wardogs and Easy Anti-Cheat can change after updates. Ask support to confirm current module availability and Windows compatibility before purchase or use.";
 const sharedLimitations =
-  "Third-party software can violate Steam and Bodycam rules and lead to account action. Compatibility and availability can change after game, anti-cheat or Windows updates.";
+  "Third-party software can violate Steam and Wardogs rules and lead to account action. Compatibility and availability can change after game, anti-cheat or Windows updates.";
 const wtSystemRequirements: SystemRequirement[] = [
   {
     icon: "reqWindows",
     text: "Supported 64-bit edition of Windows 10 or Windows 11.",
   },
-  { icon: "reqSteam", text: "Bodycam on Steam for Windows PC with current updates installed." },
+  { icon: "reqSteam", text: "Wardogs on Steam for Windows PC with current updates installed." },
   {
     icon: "reqSettings",
     text: "Administrator access for loader installation and patch updates.",
@@ -112,7 +112,7 @@ const wtSystemRequirements: SystemRequirement[] = [
   },
   {
     icon: "reqCpu",
-    text: "A system that meets Bodycam published hardware requirements.",
+    text: "A system that meets Wardogs published hardware requirements.",
   },
 ];
 type GalleryKey = keyof typeof galleryRaw;
@@ -206,13 +206,13 @@ function slugFromHref(href: string): string {
     .replace(productBase, "")
     .replace(/^\//, "")
     .replace(/\/$/, "");
-  return segment || "bodycam";
+  return segment || "wardogs";
 }
 const tierAbout: Record<string, ProductPage["about"]> = {
   lite: [
     {
       type: "p",
-      text: "Bodycam Lite focuses on awareness features such as player markers and distance information. Confirm the current module list and supported modes before choosing a plan.",
+      text: "Wardogs Lite focuses on awareness features such as player markers and distance information. Confirm the current module list and supported modes before choosing a plan.",
     },
     { type: "h2", text: "Low-profile by design" },
     {
@@ -223,7 +223,7 @@ const tierAbout: Record<string, ProductPage["about"]> = {
   pro: [
     {
       type: "p",
-      text: "Bodycam Pro is listed as the tier with aim controls in addition to Lite awareness features. Review the current target, FOV and smoothing options with support before purchase.",
+      text: "Wardogs Pro is listed as the tier with aim controls in addition to Lite awareness features. Review the current target, FOV and smoothing options with support before purchase.",
     },
     { type: "h2", text: "Match tools + awareness combined" },
     {
@@ -234,7 +234,7 @@ const tierAbout: Record<string, ProductPage["about"]> = {
   elite: [
     {
       type: "p",
-      text: "bodycam Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
+      text: "wardogs Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
     },
     { type: "h2", text: "Use Elite responsibly" },
     {
@@ -286,7 +286,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "When you need it" },
     {
       type: "p",
-      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/bodycam-cheats/ugc/) instead.",
+      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/wardogs-cheats/ugc/) instead.",
     },
     { type: "h2", text: "Full workflow" },
     {
@@ -303,7 +303,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "Realistic expectations" },
     {
       type: "p",
-      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for Bodycam team review. Pair with [HWID Spoofer](/products/bodycam-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
+      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for Wardogs team review. Pair with [HWID Spoofer](/products/wardogs-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
     },
   ],
   "unlock-all": [
@@ -353,9 +353,9 @@ const productContent: Record<
       "Patch auto-updater",
     ],
     overview: {
-      title: "Built around a clear Bodycam awareness workflow",
+      title: "Built around a clear Wardogs awareness workflow",
       paragraphs: [
-        "Bodycam Lite is the awareness tier. The listing covers player markers, distance labels and radar-style views without aim assist. Confirm the current module list and supported modes before choosing it.",
+        "Wardogs Lite is the awareness tier. The listing covers player markers, distance labels and radar-style views without aim assist. Confirm the current module list and supported modes before choosing it.",
         "Use the product details and support channel to check current compatibility, delivery and settings. No overlay eliminates account or detection risk.",
       ],
     },
@@ -383,9 +383,9 @@ const productContent: Record<
       "Discord operator support",
     ],
     overview: {
-      title: "Built around a clear Bodycam match workflow",
+      title: "Built around a clear Wardogs match workflow",
       paragraphs: [
-        "Bodycam Pro is listed with aim controls alongside Lite awareness features. Check the current activation, FOV, smoothing and target-selection options with support.",
+        "Wardogs Pro is listed with aim controls alongside Lite awareness features. Check the current activation, FOV, smoothing and target-selection options with support.",
         "Save a baseline configuration and verify compatibility after updates. The availability of any module can change, and no setting removes account risk.",
       ],
     },
@@ -420,17 +420,17 @@ const productContent: Record<
       "Private slot access",
     ],
     overview: {
-      title: "Built around a full Bodycam operator workflow",
+      title: "Built around a full Wardogs operator workflow",
       paragraphs: [
         "Elite tier is the top match package on this site, every Lite and Pro module plus objective helpers, skin cosmetics, priority patch delivery and the full ESP suite.",
-        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on buybodycamcheats.org before purchase.",
+        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on cheat-wardogs.net before purchase.",
       ],
     },
   },
   "hwid-spoofer": {
     images: slide("gpMenuVisuals", "gpGroundEsp", "gpMenuMisc"),
     goodToKnow:
-      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Bodycam.",
+      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching Wardogs.",
     limitations:
       "Spoofing does not help account-only bans. Never stack two spoof tools. Shared or work PCs may not be suitable. You accept all risk from driver-level changes.",
     systemRequirements: [
@@ -444,7 +444,7 @@ const productContent: Record<
       },
       {
         icon: "reqShieldGuide",
-        text: "Follow the portal setup guide before launching Bodycam after spoofing.",
+        text: "Follow the portal setup guide before launching Wardogs after spoofing.",
       },
       {
         icon: "reqWifi",
@@ -466,8 +466,8 @@ const productContent: Record<
     overview: {
       title: "Built around a clear hardware recovery workflow",
       paragraphs: [
-        "This bodycam HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
-        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from buybodycamcheats.org before joining a match.",
+        "This wardogs HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
+        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from cheat-wardogs.net before joining a match.",
       ],
     },
   },
@@ -480,7 +480,7 @@ const productContent: Record<
     systemRequirements: [
       {
         icon: "reqMailOrder",
-        text: "Order email used at checkout on buybodycamcheats.org.",
+        text: "Order email used at checkout on cheat-wardogs.net.",
       },
       {
         icon: "reqShieldAccount",
@@ -505,7 +505,7 @@ const productContent: Record<
     overview: {
       title: "Built around account recovery and appeal workflows",
       paragraphs: [
-        "UGC (Unban & Governance Control) is our Bodycam account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
+        "UGC (Unban & Governance Control) is our Wardogs account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
         "Build custom dispute paths, track case status and rebuild your presence with smart restriction-management tools. Support walks you through each step via Discord when you need hands-on help.",
       ],
     },
@@ -531,7 +531,7 @@ const productContent: Record<
     overview: {
       title: "Built around a local cosmetic preview workflow",
       paragraphs: [
-        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in Bodycam, searchable catalog, favorites, and skin preset export without modifying live Steam on Windows PC purchases.",
+        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in Wardogs, searchable catalog, favorites, and skin preset export without modifying live Steam on Windows PC purchases.",
         "Skins display on your client for testing and content creation. Other players see your actual inventory, not preview skins. Available standalone for cosmetic preview without match-assist modules.",
       ],
     },
@@ -552,7 +552,7 @@ const productContent: Record<
     overview: {
       title: 'DMA path for advanced setups',
       paragraphs: [
-        'Cloud DMA targets buyers who already run a two-PC cheat stack for Bodycam. It is sold separately from external Lite and Pro loaders on buybodycamcheats.org.',
+        'Cloud DMA targets buyers who already run a two-PC cheat stack for Wardogs. It is sold separately from external Lite and Pro loaders on cheat-wardogs.net.',
         'Open a ticket with your hardware list before purchase so support can confirm the path fits your rig.',
       ],
     },
@@ -563,7 +563,7 @@ function buildTierPages(): ProductPage[] {
     const slug = slugFromHref(cheat.href);
     const content = productContent[slug];
     const displayName =
-      cheat.name === "Lite" ? "bodycam Lite" : "bodycam Pro";
+      cheat.name === "Lite" ? "wardogs Lite" : "wardogs Pro";
     return {
       slug,
       kind: "tier",
@@ -654,7 +654,7 @@ export const shopCards: ShopCard[] = [
     title: "Lite",
     desc: "Player ESP, map overlay and FOV, see the map without aim assist.",
     href: liteHref,
-    buyUrl: checkoutPath("bodycam"),
+    buyUrl: checkoutPath("wardogs"),
     buyLabel: "Get access",
   },
   {
@@ -663,7 +663,7 @@ export const shopCards: ShopCard[] = [
     title: "Pro",
     desc: "Soft aim and profiles on top of every Lite ESP module.",
     href: proHref,
-    buyUrl: checkoutPath("bodycam"),
+    buyUrl: checkoutPath("wardogs"),
     buyLabel: "Get access",
     accent: "popular",
   },
@@ -701,7 +701,7 @@ export const shopCards: ShopCard[] = [
     id: "cloud-dma",
     eyebrow: "Hardware bridge",
     title: "Cloud DMA",
-    desc: "Cloud DMA add-on for players who want external hardware routing with Bodycam tools.",
+    desc: "Cloud DMA add-on for players who want external hardware routing with Wardogs tools.",
     href: `${productBase}utilities/`,
     buyUrl: checkoutPath("cloudDma"),
     buyLabel: "Get Cloud DMA",
@@ -742,6 +742,6 @@ export const productHub = {
   title: t.products.title,
   subtitle: t.products.subtitle,
   description:
-    "Compare Bodycam Lite awareness, Pro aim controls and separate utilities for Windows PC. Confirm current features, availability and terms before checkout.",
-  buyUrl: checkoutPath("bodycam"),
+    "Compare Wardogs Lite awareness, Pro aim controls and separate utilities for Windows PC. Confirm current features, availability and terms before checkout.",
+  buyUrl: checkoutPath("wardogs"),
 };

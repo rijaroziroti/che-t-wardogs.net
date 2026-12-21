@@ -14,9 +14,9 @@ import { getPageH1, getPageH2 } from '../../../config/pageSeo';
 import PageIntro from '../../../components/PageIntro.astro';
 import ProductGalleryFlipSection from '../../../components/product/ProductGalleryFlipSection.astro';
 
-const seo = resolvePageSeo('/products/bodycam-cheats/');
-const pageH1 = getPageH1('/products/bodycam-cheats/') ?? t.products.title;
-const pageH2 = getPageH2('/products/bodycam-cheats/') ?? t.products.heading;
+const seo = resolvePageSeo('/products/wardogs-cheats/');
+const pageH1 = getPageH1('/products/wardogs-cheats/') ?? t.products.title;
+const pageH2 = getPageH2('/products/wardogs-cheats/') ?? t.products.heading;
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Products', path: productHub.path },
@@ -49,7 +49,7 @@ const breadcrumbs = [
         class="mt-6"
         h1={pageH1}
         accent={pageH2}
-        description={`${t.products.subtitle} Compare tiers below, then scroll to see what each module unlocks for Bodycam and anti-cheat-backed servers.`}
+        description={`${t.products.subtitle} Compare tiers below, then scroll to see what each module unlocks for Wardogs and anti-cheat-backed servers.`}
       />
 
       <div class="catalog-grid catalog-grid--products-hub mt-10">
@@ -74,6 +74,6 @@ const breadcrumbs = [
   <ProductModuleFeaturesSection />
 
   <div class="mx-auto max-w-6xl px-5 pb-16">
-    <SeoRelatedLinks title="More bodycam cheat resources" />
+    <SeoRelatedLinks title="More wardogs cheat resources" />
   </div>
 </BaseLayout>

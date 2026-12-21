@@ -1,4 +1,4 @@
-import { BODYCAM_RAID_IMAGE_URLS } from './bodycamImageUrls';
+import { WARDOGS_RAID_IMAGE_URLS } from './wardogsImageUrls';
 
 export interface ProductGalleryCard {
   id: string;
@@ -9,42 +9,42 @@ export interface ProductGalleryCard {
   points: string[];
 }
 
-/** In-raid gallery cards on the Bodycam products hub. */
+/** In-raid gallery cards on the Wardogs products hub. */
 export const productGalleryCards: ProductGalleryCard[] = [
   {
-    id: 'bodycam-combat-assist',
+    id: 'wardogs-combat-assist',
     title: 'Combat & Aim',
-    image: BODYCAM_RAID_IMAGE_URLS[0],
-    imageAlt: 'Bodycam in-raid gameplay screenshot',
+    image: WARDOGS_RAID_IMAGE_URLS[0],
+    imageAlt: 'HBS Forces Wardogs combat gameplay video still',
     tag: 'Combat',
     points: [
-      'Tune aim assistance and recoil control for your preferred feel.',
-      'Review weapon handling and target tracking options.',
-      'Adjust movement and timing for close-range encounters.',
+      'Review soft aim, target selection and recoil settings.',
+      'Choose a readable player ESP layout during fights.',
+      'Tune movement assistance for close-range encounters.',
     ],
   },
   {
-    id: 'bodycam-esp',
-    title: 'Vision & ESP',
-    image: BODYCAM_RAID_IMAGE_URLS[1],
-    imageAlt: 'Bodycam tactical gameplay screenshot',
-    tag: 'Vision',
+    id: 'wardogs-esp',
+    title: 'Loot & Resource Awareness',
+    image: WARDOGS_RAID_IMAGE_URLS[1],
+    imageAlt: 'Niksion Wardogs Season 2 gameplay video still at 15 seconds',
+    tag: 'Resources',
     points: [
-      'Use player and distance indicators to read nearby activity.',
-      'Identify teammates and opponents more clearly.',
-      'Keep visual information legible across dark and outdoor scenes.',
+      'Use map and player information to plan resource routes.',
+      'Prioritize supplies and objectives before rotating.',
+      'Keep awareness markers readable in busy areas.',
     ],
   },
   {
-    id: 'bodycam-world-esp',
+    id: 'wardogs-world-esp',
     title: 'Tactical & Map Intel',
-    image: BODYCAM_RAID_IMAGE_URLS[2],
-    imageAlt: 'Bodycam in-raid tactical view',
+    image: WARDOGS_RAID_IMAGE_URLS[2],
+    imageAlt: 'Niksion Wardogs Season 2 tactical gameplay video still at 36 seconds',
     tag: 'Tactics',
     points: [
-      'Review map routes, cover, and useful sightlines.',
-      'Track nearby combat activity and changing threats.',
-      'Use positioning information to plan safer rotations.',
+      'Compare routes to objectives and valuable areas.',
+      'Track nearby activity before committing to a push.',
+      'Use cover and squad positioning to guide rotations.',
     ],
   },
 ];

@@ -13,21 +13,22 @@ import { externalLinkProps } from '../../../utils/externalLink';
 import { productHub } from '../../../data/products';
 import { getProductFaqs } from '../../../data/faq';
 import {
-  bodycamCheckoutDeliverySteps,
-  bodycamCheckoutIncludedFeatures,
-} from '../../../data/bodycamCheckoutDetails';
+  wardogsCheckoutDeliverySteps,
+  wardogsCheckoutIncludedFeatures,
+} from '../../../data/wardogsCheckoutDetails';
 import { LIVE_STATUS_OVERALL, STATUS_LABEL } from '../../../config/status';
 import { t } from '../../../i18n';
+import { WARDOGS_IMAGE_URLS } from '../../../data/wardogsImageUrls';
 
 const pagePath = `${productHub.path}details/`;
 const seo = resolvePageSeo(pagePath);
-const pageH1 = getPageH1(pagePath) ?? 'Bodycam Cheats Price & Checkout';
+const pageH1 = getPageH1(pagePath) ?? 'Wardogs Cheats Price & Checkout';
 const pageH2 = getPageH2(pagePath) ?? 'Features, status & delivery';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Product details', path: pagePath },
 ];
-const buyUrl = checkoutPath('bodycam');
+const buyUrl = checkoutPath('wardogs');
 const buyLink = externalLinkProps(buyUrl);
 const faqs = getProductFaqs('pro', 'tier');
 const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
@@ -50,10 +51,10 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
         <div class="product-details-checkout__main">
           <div class="product-details-checkout__badges">
             <span class="product-details-checkout__badge product-details-checkout__badge--accent">
-              Undetected
+              Check status
             </span>
-            <span class="product-details-checkout__badge">Bodycam · Windows PC</span>
-            <span class="product-details-checkout__badge">buybodycamcheats.org</span>
+            <span class="product-details-checkout__badge">Wardogs · Windows PC</span>
+            <span class="product-details-checkout__badge">cheat-wardogs.net</span>
           </div>
 
           <h1 class="text-3xl font-bold tracking-tight md:text-4xl">{pageH1}</h1>
@@ -66,7 +67,7 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
             <h2 id="included-features-title">Included features</h2>
             <ul class="product-details-checkout__features">
               {
-                bodycamCheckoutIncludedFeatures.map((row) => (
+                wardogsCheckoutIncludedFeatures.map((row) => (
                   <li class="product-details-checkout__feature">
                     <span class="product-details-checkout__check" aria-hidden="true">
                       <Icon name="check" size={14} />
@@ -81,10 +82,10 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
             </ul>
           </section>
 
-          <section class="product-details-checkout__section" aria-labelledby="bodycam-status-title">
-            <h2 id="bodycam-status-title">Bodycam patches &amp; loader status</h2>
+          <section class="product-details-checkout__section" aria-labelledby="wardogs-status-title">
+            <h2 id="wardogs-status-title">Wardogs patches &amp; loader status</h2>
             <p>
-              Bodycam team ships hotfixes often—offsets move and stale loaders get flagged. We mirror that rhythm on
+              Wardogs team ships hotfixes often—offsets move and stale loaders get flagged. We mirror that rhythm on
               the status page: when the banner says Updating or Offline, do not inject. Renew or launch only when Lite or
               Pro shows Online and Discord #status confirms a compatible build, so you are not paying for a dead loader after
               a patch.
@@ -99,14 +100,23 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
           <section class="product-details-checkout__section" aria-labelledby="checkout-delivery-title">
             <h2 id="checkout-delivery-title">Checkout and delivery</h2>
             <ol class="product-details-checkout__steps">
-              {bodycamCheckoutDeliverySteps.map((step) => (
+              {wardogsCheckoutDeliverySteps.map((step) => (
                 <li>{step}</li>
               ))}
             </ol>
             <p>
               Player ESP, Aim assist, Map Overlay, and Radar share the same Lite/Pro checkout. HWID Spoofer, UGC, Skin
-              Changer, and Cloud DMA are separate products—each with its own purchase flow on the{' '}
+              Changer, and Cloud DMA are listed on the same Wardogs checkout, with details on the{' '}
               <a href={productHub.path} class="text-primary hover:underline">products hub</a>.
+            </p>
+            <p>
+              Comparing Wardogs cheats price or a one-day, seven-day, or thirty-day key? Confirm the actual price,
+              license period, delivery time, and refund terms at the partner checkout before paying. This page does
+              not promise a specific plan length or price.
+            </p>
+            <p>
+              Check the current setup guide or ask support whether controller input or a USB device is required for
+              the product you select. Requirements can differ between a PC loader and a DMA setup.
             </p>
           </section>
         </div>
@@ -116,8 +126,8 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
             <div class="product-details-checkout__card">
               <img
                 class="product-details-checkout__card-img"
-                src="https://ooszazcwzmwhitdxwtom.supabase.co/storage/v1/object/public/seo-media-library/bodycam/17b9a1bf-b085-4c30-aa99-c77f87181cc5/1794770606357-mxiwbd-foggy-burned-forest-through-scope.webp"
-                alt="Bodycam mission with ESP overlay on PC"
+                src={WARDOGS_IMAGE_URLS[3]}
+                alt="Wardogs mission with ESP overlay on PC"
                 width={640}
                 height={400}
                 loading="eager"
@@ -127,7 +137,7 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
                 <div class="product-details-checkout__card-head">
                   <img
                     class="product-details-checkout__card-logo"
-                    src="/images/bodycam-logo-transparent.png"
+                    src="/images/wardogs-logo-cutout.png"
                     alt=""
                     width={44}
                     height={44}
@@ -136,9 +146,9 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
                     aria-hidden="true"
                   />
                   <div>
-                    <p class="product-details-checkout__card-title">Bodycam Cheats</p>
+                    <p class="product-details-checkout__card-title">Wardogs Cheats</p>
                     <p class="product-details-checkout__card-meta">
-                      Undetected · Lite &amp; Pro · Status {statusLabel}
+                      Lite &amp; Pro · Status {statusLabel}
                     </p>
                   </div>
                 </div>
@@ -149,11 +159,11 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
                   class="product-details-checkout__buy"
                   {...buyLink}
                 >
-                  Buy Bodycam Cheats
+                  Buy Wardogs Cheats
                   <Icon name="arrowRight" size={17} />
                 </Button>
                 <p class="product-details-checkout__card-foot">
-                  Instant delivery · Check loader status first
+                  Confirm delivery terms and loader status first
                 </p>
               </div>
             </div>

@@ -30,7 +30,7 @@ Raw JSON:
 
 ## Root causes identified
 
-1. **Wrong LCP preload** — preloaded `marathon-hero-1.webp` (~85KB) while `<img>` used `-512.webp`; double fetch and delayed paint.
+1. **Wrong LCP preload** — preloaded `wardogs-hero-1.webp` (~85KB) while `<img>` used `-512.webp`; double fetch and delayed paint.
 2. **Hero image selection** — `sizes: 100vw` on mobile pushed browsers toward larger `srcset` candidates.
 3. **Render-blocking CSS** — many `_astro/*.css` files on first paint (fixed with `inlineStylesheets: 'always'` + self-hosted fonts).
 4. **Main-thread JS** — Starwind carousel, FAQ accordion, mobile sheet, and hero Embla on homepage (high TBT on mobile).
@@ -49,7 +49,7 @@ Raw JSON:
 ## Re-run
 
 ```bash
-cd w-rframehacks.org-main
+cd che-t-wardogs.net-main/source
 npm run build
 npm run preview -- --port 4173
 node scripts/run-lighthouse.mjs after

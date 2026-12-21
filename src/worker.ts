@@ -1,5 +1,5 @@
 /**
- * Cloudflare Worker: 301 www/http (+ alternate hosts) → https://buybodycamcheats.org,
+ * Cloudflare Worker: 301 www/http → https://cheat-wardogs.net,
  * 302 /go/* checkout hops, then static assets.
  * Requires assets.run_worker_first = true so this runs before index.html is served.
  */
@@ -9,19 +9,9 @@ export interface Env {
   ASSETS: Fetcher;
 }
 
-const CANONICAL_HOST = 'buybodycamcheats.org';
-/** Alternate domains → 301 to CANONICAL_HOST (do not list the canonical host itself). */
-const LEGACY_HOSTS = new Set([
-  'getrobruncheats.net',
-  'www.getrobruncheats.net',
-  'reddead2cheats.net',
-  'www.reddead2cheats.net',
-]);
-
+const CANONICAL_HOST = 'cheat-wardogs.net';
 function needsHostRedirect(request: Request, url: URL): boolean {
   const host = url.hostname.toLowerCase();
-  if (LEGACY_HOSTS.has(host)) return true;
-
   const onCanonical = host === CANONICAL_HOST || host === `www.${CANONICAL_HOST}`;
   if (!onCanonical) return false;
 

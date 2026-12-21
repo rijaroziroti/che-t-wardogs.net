@@ -1,5 +1,5 @@
 /**
- * Editorial pass: bodycam voice, strip Lite/Pro tier talk from blog + forum blobs.
+ * Editorial pass: wardogs voice, strip Lite/Pro tier talk from blog + forum blobs.
  * Does not touch page SEO, UI strings, or products.ts tier routes.
  */
 import fs from 'node:fs';
@@ -17,8 +17,8 @@ const FILES = [
 ];
 
 const REPLACEMENTS = [
-  [/bodycam Pro/g, 'bodycam Cheats'],
-  [/bodycam Lite/g, 'bodycam Cheats'],
+  [/wardogs Pro/g, 'wardogs Cheats'],
+  [/wardogs Lite/g, 'wardogs Cheats'],
   [/Lite vs Pro/gi, 'ESP vs bite assist'],
   [/lite vs pro/gi, 'ESP vs bite assist'],
   [/Lite\/Pro/g, 'main cheat'],
@@ -62,10 +62,10 @@ const REPLACEMENTS = [
   [/rifle and DMR/gi, 'carnivore bite range'],
   [/ADS/gi, 'sprint bite'],
   [/down-sight/gi, 'locked bite'],
-  [/play bf/gi, 'play bodycam'],
-  [/play BF/gi, 'play bodycam'],
-  [/product: "bodycam Pro"/g, 'product: "bodycam Cheats"'],
-  [/productHref: "\/products\/bodycam-cheats\/pro\/"/g, 'productHref: "/products/bodycam-cheats/"'],
+  [/play bf/gi, 'play wardogs'],
+  [/play BF/gi, 'play wardogs'],
+  [/product: "wardogs Pro"/g, 'product: "wardogs Cheats"'],
+  [/productHref: "\/products\/wardogs-cheats\/pro\/"/g, 'productHref: "/products/wardogs-cheats/"'],
   [/bought pro after/gi, 'bought access after'],
   [/pub conquest/gi, 'pub official'],
   [/in conquest/gi, 'on official'],

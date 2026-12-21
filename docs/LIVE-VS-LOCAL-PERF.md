@@ -7,7 +7,7 @@
 
 | Check | Result |
 |-------|--------|
-| DNS / fetch `buymarathoncheats.com` | **Unreachable** from build agent (DNS resolution failed) |
+| DNS / fetch `buywardogscheats.com` | **Unreachable** from build agent (DNS resolution failed) |
 | PageSpeed Insights API | **HTTP 429** without `PAGESPEED_API_KEY` |
 
 Run on your machine after deploy:
@@ -58,7 +58,7 @@ After deploy, `npm run audit:live` should show:
 - HTTP **200** on `/`
 - `content-encoding: br` or `gzip`
 - `cache-control` with `max-age` + `stale-while-revalidate`
-- Hero preload URL matches `marathon-hero-1-320.webp`
+- Hero preload URL matches `wardogs-hero-1-320.webp`
 - Main CSS preload `/_astro/...css`
 
 JSON: `docs/live-vs-local-perf.json` (updated each run).

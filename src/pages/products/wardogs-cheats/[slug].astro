@@ -10,7 +10,6 @@ import { DEFAULT_OG_IMAGE, fitMetaDescription, fitMetaTitle } from '../../../con
 import { getPageSeoEntry } from '../../../config/pageSeo';
 import { breadcrumbSchema, productSchema } from '../../../utils/schema';
 import { getProductFromPriceUsd } from '../../../data/productPricing';
-import { reviews, getReviewStats } from '../../../data/reviews';
 import ProductDetail from '../../../components/ProductDetail.astro';
 
 export function getStaticPaths() {
@@ -29,11 +28,9 @@ const seoEntry = getPageSeoEntry(pagePath);
 const metaTitle = fitMetaTitle(seoEntry?.title ?? product.title, '');
 const metaDescription = fitMetaDescription(seoEntry?.description ?? product.desc);
 const inCatalog = isCatalogProductSlug(product.slug);
-const productReviews = reviews.filter((r) => r.productHref.includes(`/${product.slug}/`));
-const reviewStats = getReviewStats(productReviews);
 /** Short crumb label — full SEO string stays in <title>. */
 const crumbName =
-  product.kind === 'tier' ? `bodycam ${product.name}` : product.name;
+  product.kind === 'tier' ? `wardogs ${product.name}` : product.name;
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Products', path: productHub.path },
@@ -61,14 +58,6 @@ const breadcrumbs = [
             image: product.images[0]?.src,
             sku: product.slug,
             priceUsd: getProductFromPriceUsd(product.slug),
-            ...(reviewStats.count > 0
-              ? {
-                  aggregateRating: {
-                    ratingValue: reviewStats.average,
-                    reviewCount: reviewStats.count,
-                  },
-                }
-              : {}),
           }),
           breadcrumbSchema(breadcrumbs),
         ]
